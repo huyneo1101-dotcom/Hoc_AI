@@ -28,7 +28,25 @@ Trang tĩnh 1 file: `index.html` (~4.070 dòng, đo 07/08/2026), HTML + CSS + va
     *"dễ hiểu, dễ nắm bắt, dễ thực hiện"*: (i) không thuật ngữ trần, chữ nghề phải dịch ngay trong câu hoặc
     có mục từ điển; (ii) mỗi mục mở bằng một câu nói việc này giúp được gì, đọc một lần là hiểu; (iii) có bước
     làm cụ thể người không làm kỹ thuật làm theo được, không chỉ kể chuyện video. Bản 26/11 viết theo lối tổng
-    hợp, còn nặng số liệu của tác giả video: lượt sau phải soát lại theo 03 tiêu chí này.
+    hợp, còn nặng số liệu của tác giả video; **đã soát lại 30/11/2026**.
+  - **Khuôn mục kiến thức YouTube (30/11/2026)**: mở bằng `<p class="giup-gi"><b>Giúp gì:</b> …</p>`,
+    kết bằng `<div class="lam-ngay"><b>Làm thử ngay</b><ol class="steps">…</ol></div>`, rồi dòng
+    `source-note` «Theo video:» có link. Section nào có «Theo video:» mà thiếu một trong hai khối là
+    `them-kien-thuc.py --kiem-trang` báo lỗi, `khoe.py` ĐỎ.
+  - ⛔ **Từ 30/11/2026 đường thêm hằng ngày là `them-kien-thuc.py`**, gọi ở BƯỚC 7 của routine
+    YouTube 19:00 (Sonnet, vỏ khoá chỉ ghi được `TomTatYouTube/ket-qua/**`). Phiên viết
+    `ket-qua/kien-thuc-<ngày>.json`; script dựng HTML (mục mới cuối tab kèm dòng mục lục, hoặc
+    `vao_muc` ghép khối `<h3>` vào cuối một mục có sẵn, hoặc `tab_moi` tạo tab đủ 03 chỗ và đánh lại
+    `st-num`), rồi kiểm và tự commit + push. Cổng chặn: id trùng · tab lạ · mục lục trỏ sai · tab
+    thiếu khoá `subs` · khối từ điển khác HEAD ngoài mục vừa thêm (thuật ngữ đi qua
+    `them-tu.py::them_mot`) · video chưa có trong `ban-tin-*.md` hoặc đã có trên trang · thiếu Giúp
+    gì, dưới 02 bước, chữ nghề tiếng Anh để trần, quá 10 con số, dấu `< >`. `--muc-luc` in danh sách
+    tab và mục; `--thu` kiểm không ghi; `--tu-kiem` 24 ca (18 PHẢI CHẶN); `--ban-hong` 12 bản hỏng.
+    Cây Hoc_AI có thay đổi chưa lưu thì script trả mã 3 và không đụng gì: đó là việc của phiên khác.
+  - ⚠️ Phép dò chữ nghề trần coi chữ ASCII viết thường là tiếng Anh TRỪ KHI khớp hình dạng âm tiết
+    Việt (`trong`, `theo`, `nhanh` cũng là ASCII), có trong `data-k` của từ điển, nằm trong ngoặc
+    hoặc ngoặc kép cong, đứng ngay trước dấu `(`, hoặc theo sau một tên riêng viết hoa (`Split
+    view`). Chặn oan chữ quen thì thêm vào `CHU_QUEN`, đừng nới phép dò.
   - ⚠️ Thêm/gỡ tab con phải sờ đủ **03 chỗ**: nút trong `.subtabs`, khối `<div class="subwrap" id="sub-<tên>">`, và khoá trong bảng `subs` của `showSubTab()`. Thiếu chỗ thứ ba thì tab câm — bấm nút không có gì xảy ra, **không lỗi nào phát ra**.
   - **Sắp xếp lại toàn trang 14/08/2026**: tách `skills` khỏi tab `claude` thành tab riêng (Skills nay dùng được cả trên claude.ai và API, không còn là chuyện riêng của Claude Code); thêm tab `multiai`; gộp mục 7 "Mẹo nâng cao" của `general` vào mục 4 và 6 vì trùng với `overview`; đổi lưới 24 thẻ công cụ ở `general` mục 2 thành **một bảng gọn có link** sang trang chi tiết, vì phần mô tả sâu đã nằm ở `toolsdeep`.
 - **Tham chiếu chéo giữa các tab viết bằng TÊN TAB, không viết "tab trước"** — thứ tự tab đã đổi một lần và sẽ còn đổi. Đổi tên hay đổi số mục thì `grep` cả file các chuỗi dạng `tab "<tên>", mục N` rồi sửa hết trong cùng lượt; các chuỗi này còn nằm trong `explain` của bộ câu hỏi quiz.
