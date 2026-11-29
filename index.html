@@ -284,6 +284,11 @@
   .steps{margin:0;padding-left:1.3rem}
   .steps li{margin:6px 0;font-size:.94rem}
   section > h3{font-size:1.05rem;margin:26px 0 8px}
+  /* Khuôn mục kiến thức tổng hợp từ YouTube (QD-387): dòng mở "Giúp gì" và khung "Làm thử ngay". */
+  .giup-gi{background:var(--card);border-left:4px solid var(--pink);border-radius:8px;padding:10px 14px;margin:8px 0 14px;font-size:.95rem}
+  .giup-gi b{color:var(--pink)}
+  .lam-ngay{background:#eef6ee;border:1px solid #c9dfc9;border-radius:12px;padding:14px 18px;margin:16px 0}
+  .lam-ngay > b{display:block;margin-bottom:6px;color:#2f6b34}
   .applinks{margin:14px 0 4px;display:flex;flex-direction:column;gap:8px}
   .applinks-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
   .applinks-name{font-size:.82rem;font-weight:600;color:var(--muted);min-width:92px}
@@ -915,103 +920,83 @@ Không dùng từ "tuyệt vời"/"hàng đầu", không chèn emoji, không vi�
 
   <section id="thoi-quen-ai">
     <h2><span class="num">8</span> Thói quen dùng AI lâu dài: đúc kết từ người dùng thật</h2>
-    <p>Các mục trên dạy cách hỏi cho đúng. Mục này gom những thói quen mà người dùng AI hằng ngày nhiều năm rút ra,
-      tổng hợp từ các video hướng dẫn trên YouTube tháng 11/2026. Mỗi ý đều ghi rõ lấy từ video nào ở cuối mục; số
-      liệu là lời của tác giả video, chưa được kiểm độc lập.</p>
+    <p class="giup-gi"><b>Giúp gì:</b> biết việc nào nên giao hẳn cho AI, việc nào phải tự làm, và vài thói quen nhỏ
+      để AI mỗi tuần một hợp ý mình hơn mà mình không mệt thêm.</p>
 
-    <h3>Khi nào nên giao hẳn việc cho AI</h3>
+    <h3>Việc nào nên giao hẳn cho AI</h3>
     <div class="card">
       <table class="course-table">
         <tr><th style="width:38%">Tình huống</th><th>Nên làm gì</th></tr>
-        <tr><td><strong>Bạn đã tự làm được</strong>, AI làm ngang bằng và tiết kiệm nhiều thời gian</td>
-          <td>Giao hẳn cho AI, chỉ kiểm lại kết quả.</td></tr>
-        <tr><td><strong>Bạn không biết làm</strong>, sau này cũng không cần biết, và làm sai không gây hậu quả</td>
+        <tr><td><strong>Việc bạn đã tự làm được</strong>, AI làm ngang bằng mà nhanh hơn</td>
+          <td>Giao hẳn cho AI, bạn chỉ kiểm lại kết quả.</td></tr>
+        <tr><td><strong>Việc bạn không biết làm</strong>, sau này cũng không cần biết, và làm sai không gây hậu quả</td>
           <td>Giao hẳn cho AI.</td></tr>
-        <tr><td><strong>Mọi trường hợp còn lại</strong>, nhất là việc bạn phải chịu trách nhiệm lâu dài</td>
-          <td>Tự làm, học thêm, thuê người làm, hoặc đổi kế hoạch. Buộc phải dùng AI thì làm bước
-            <strong>giả định thất bại trước</strong> (premortem): tưởng tượng kế hoạch đã hỏng rồi lần ngược xem hỏng
-            vì đâu.</td></tr>
+        <tr><td><strong>Mọi việc còn lại</strong>, nhất là việc bạn phải chịu trách nhiệm</td>
+          <td>Tự làm hoặc thuê người. Buộc phải dùng AI thì trước khi làm, tưởng tượng việc đã hỏng rồi tự hỏi hỏng
+            vì đâu (cách này gọi là premortem), để chặn trước lỗ hổng.</td></tr>
       </table>
     </div>
-    <div class="tip">⚠️ Một người dạy cách học (Justin Sung) đếm được: ở lĩnh vực mình rành, ông không đồng ý với
-      30 đến 40% nội dung AI trả lời; ở lĩnh vực không rành, con số tụt còn 2 đến 5%. Nghĩa là
-      <strong>càng ít hiểu một việc, càng khó thấy AI sai</strong>, chứ không phải AI sai ít hơn. Cái giá lớn nhất là
-      mất lòng tin: cấp trên không còn phân biệt được đâu là phán đoán của bạn, đâu là của máy.</div>
+    <div class="tip">⚠️ <strong>Càng ít hiểu một việc, càng khó thấy AI sai.</strong> Một người dạy cách học (Justin
+      Sung) kể: ở việc mình rành, ông thấy AI sai rất nhiều chỗ; ở việc không rành, ông gần như không thấy lỗi nào, dù
+      AI không hề sai ít đi. Cái giá lớn nhất là mất lòng tin: người khác không còn biết đâu là ý của bạn, đâu là của máy.</div>
 
-    <h3>06 mẹo dùng được nhiều năm</h3>
-    <div class="card">
-      <ul class="checklist">
-        <li><strong>Đổi tài liệu sang chữ thuần trước khi đưa cho AI.</strong> Một file PDF 661 KB đổi sang dạng
-          chữ thuần (markdown) còn 94 KB, AI đọc nhanh hơn và tốn ít hạn mức hơn. Thư mục nhiều file thì nhờ AI lập
-          một file mục lục: mỗi file một dòng mô tả và lúc nào cần dùng, để lần sau AI chỉ mở đúng file cần.</li>
-        <li><strong>Câu lệnh hay dùng thì lưu sẵn</strong> trong ứng dụng gõ tắt của điện thoại hoặc máy tính. Việc
-          nhiều bước lặp lại theo cùng một quy trình thì đóng thành Skill (xem tab “Agent Skills”).</li>
-        <li><strong>Bắt AI nhắc lại mục tiêu trước việc quan trọng.</strong> Bảo AI diễn đạt lại bạn muốn gì và
-          đưa kế hoạch để duyệt trước khi làm. Ví dụ chọn một trong ba bên tổ chức đám cưới: kế hoạch AI đưa ra thiếu
-          bảng chấm điểm, bổ sung 05 tiêu chí có trọng số thì kết quả mới dùng được.</li>
-        <li><strong>Một ví dụ mẫu tốt hơn một lệnh dài.</strong> Đưa một bản mẫu đúng ý, AI bắt chước chuẩn hơn là
-          đọc mười dòng mô tả.</li>
-        <li><strong>Thử nhỏ trước khi làm hàng loạt.</strong> Duyệt kết quả trên 05 file rồi mới cho AI làm 200 file.</li>
-        <li><strong>Mỗi công cụ một sổ quy tắc riêng.</strong> Ví dụ với lịch: cuộc họp mặc định 45 phút; với thư:
-          trả lời ngắn, không ký tên. Ghi một lần vào phần hướng dẫn riêng của AI, khỏi dặn lại mỗi lần.</li>
-      </ul>
-    </div>
-
-    <h3>Vòng học: AI soạn nháp, bạn sửa, AI so lại</h3>
-    <p>Người đứng đầu Instagram (Adam Mosseri) nói thẳng: AI mới dùng chỉ ở mức <strong>trung bình của
-      internet</strong>, muốn nó hợp với mình phải có vòng học. Cách làm giống nhau ở nhiều video:</p>
-    <ol class="steps">
-      <li>AI soạn bản nháp (thư trả lời, tóm tắt họp, bài đăng).</li>
-      <li>Bạn sửa rồi mới gửi đi.</li>
-      <li>Cuối ngày cho AI so bản nháp của nó với bản bạn đã gửi, rút ra quy tắc mới và ghi vào phần hướng dẫn.</li>
-    </ol>
-    <div class="tip">💡 Bản tóm tắt họp của ông lúc đầu vô dụng; sau 01 đến 02 tháng cho AI tự chấm theo biên bản
-      thật, bản tóm tắt mới thành hữu ích. Đừng bỏ cuộc sau tuần đầu.</div>
-
-    <h3>Nói chuyện thay vì viết lệnh dài</h3>
+    <h3>08 thói quen dùng được nhiều năm</h3>
     <ul class="checklist">
-      <li><strong>Cho AI hỏi ngược lại</strong> tới khi nó hiểu đủ yêu cầu, thay vì cố viết một câu lệnh hoàn hảo.
-        Nói bằng giọng cũng được, nhanh hơn gõ.</li>
-      <li><strong>Coi mọi thứ AI viết là giả thuyết.</strong> Đưa sang AI khác phản biện (xem tab “Dùng nhiều AI”),
-        bật chế độ suy nghĩ sâu, rồi mới tới lượt mình soát.</li>
-      <li><strong>Sửa ảnh thì chỉ khoanh chỗ lỗi</strong>, đừng bắt AI vẽ lại cả bức, vì vẽ lại là hỏng luôn chỗ
-        đang đẹp.</li>
-      <li><strong>Bắt đầu bằng bản miễn phí</strong>, chỉ trả phí khi AI đã giúp kiếm lại được tiền.</li>
-      <li><strong>Trẻ từ cấp hai trở xuống</strong> không nên dùng AI tự do khi không có bố mẹ ngồi cùng. Một học
-        sinh lớp 8 kể ba lần hỏi, AI cho ra cùng một mở bài.</li>
-      <li><strong>Đặt kỳ vọng khoảng 80%.</strong> Yêu cầu càng rõ, kết quả càng sát ý, nhưng phần còn lại và
-        quyết định cuối vẫn là của người.</li>
+      <li><strong>Đổi tài liệu sang chữ thuần trước khi đưa cho AI.</strong> File PDF nặng thì nhờ AI chép ra thành chữ
+        (Word, hoặc markdown là chữ trơn có đánh dấu tiêu đề); AI đọc nhanh hơn và tốn ít hạn mức hơn.</li>
+      <li><strong>Câu lệnh hay dùng thì lưu sẵn</strong> trong phần gõ tắt của điện thoại hoặc máy tính. Việc nhiều bước
+        lặp lại thì đóng thành Skill (xem tab “Agent Skills”).</li>
+      <li><strong>Bắt AI nhắc lại mục tiêu trước việc quan trọng</strong>: bảo AI nói lại bạn muốn gì và đưa kế hoạch để
+        bạn duyệt, rồi mới làm.</li>
+      <li><strong>Cho AI hỏi ngược lại</strong> tới khi hiểu đủ yêu cầu, thay vì cố viết một câu lệnh hoàn hảo. Nói bằng
+        giọng cũng được, nhanh hơn gõ.</li>
+      <li><strong>Một ví dụ mẫu tốt hơn một lệnh dài.</strong> Đưa một bản mẫu đúng ý, AI bắt chước chuẩn hơn là đọc
+        mười dòng mô tả.</li>
+      <li><strong>Thử nhỏ trước khi làm hàng loạt</strong>: duyệt kết quả trên vài file rồi mới cho AI làm cả trăm file.</li>
+      <li><strong>Sửa ảnh thì chỉ khoanh chỗ lỗi</strong>, đừng bắt AI vẽ lại cả bức, vì vẽ lại là hỏng luôn chỗ đang đẹp.</li>
+      <li><strong>Ghi quy tắc riêng một lần</strong> vào phần hướng dẫn riêng của AI (ví dụ: thư trả lời ngắn, không ký
+        tên), khỏi dặn lại mỗi lần.</li>
     </ul>
 
-    <h3>Đừng để AI làm “cháy não”</h3>
-    <p>Khảo sát của BCG trên gần 1.500 người đi làm ở Mỹ (đăng trên Harvard Business Review) gọi hiện tượng mệt vì
-      phải canh AI liên tục là <strong>“cháy não vì AI”</strong>: 14% người dùng từng gặp, nhóm này mắc lỗi nghiêm
-      trọng nhiều hơn 39%. Năng suất tăng khi dùng 02 công cụ, cao nhất ở 03 công cụ, và <strong>giảm từ công cụ
-      thứ 04</strong>.</p>
-    <div class="card">
-      <ul class="checklist">
-        <li><strong>Quy tắc 3 · 1 · 0:</strong> tối đa 03 công cụ AI, mỗi lúc 01 việc, 0 lệnh giao cho AI ngoài giờ
-          làm.</li>
-        <li><strong>Giao AI việc lặp lại, ít rủi ro, dễ kiểm</strong>: tóm tắt họp, đổi định dạng bảng, dựng khung
-          thư. Báo cáo tài chính, soát hợp đồng thì tự làm.</li>
-        <li><strong>Nếu soát bài của AI mất nhiều thời gian hơn tự làm, hãy tự làm.</strong></li>
-        <li>Mỗi lúc chỉ mở một tab; mỗi đầu việc một thẻ trên bảng 03 cột (chờ làm · đang làm · chờ duyệt).</li>
-      </ul>
-    </div>
-    <div class="tip">ℹ️ Hạn chế của khảo sát: số liệu do người tham gia tự khai, chưa rõ hiện tượng ngắn hạn hay lâu
-      dài, và BCG là công ty bán dịch vụ tư vấn chuyển đổi AI.</div>
-    <div class="tip">🔁 Việc AI chưa làm được hôm nay thì <strong>3 đến 6 tháng sau thử lại</strong>: model mới ra liên
-      tục, thứ từng thất bại có thể đã làm được (lời khuyên của giám đốc hãng Box).</div>
+    <h3>Cho AI hiểu ý mình dần: AI soạn nháp, bạn sửa, AI so lại</h3>
+    <p>AI mới dùng chỉ viết ở mức trung bình của mọi người trên mạng. Muốn AI viết giống mình thì cho nó học từ chính
+      những chỗ bạn sửa (cách làm ở khung “Làm thử ngay” cuối mục). Người đứng đầu Instagram (Adam Mosseri) kể bản tóm
+      tắt họp do AI viết lúc đầu vô dụng, phải sau một hai tháng làm theo vòng này mới thành hữu ích. Đừng bỏ cuộc sau
+      tuần đầu.</p>
+
+    <h3>Đừng để việc canh AI làm mình kiệt sức</h3>
+    <p>Phải canh AI liên tục cũng mệt như làm việc thật. Một khảo sát của hãng tư vấn BCG ghi nhận người dùng quá nhiều
+      công cụ AI cùng lúc thì mệt hơn và mắc lỗi nhiều hơn (số liệu do người tham gia tự khai; BCG cũng là hãng bán dịch
+      vụ tư vấn AI).</p>
+    <ul class="checklist">
+      <li><strong>Tối đa 03 công cụ AI, mỗi lúc 01 việc</strong>, và không giao việc cho AI ngoài giờ làm.</li>
+      <li><strong>Giao AI việc lặp lại, ít rủi ro, dễ kiểm</strong>: tóm tắt họp, đổi định dạng bảng, dựng khung thư.
+        Báo cáo tài chính, soát hợp đồng thì tự làm.</li>
+      <li><strong>Soát bài của AI mất nhiều thời gian hơn tự làm thì tự làm.</strong></li>
+      <li><strong>Việc AI chưa làm được hôm nay thì vài tháng sau thử lại</strong>: model mới ra liên tục, thứ từng thất
+        bại có thể đã làm được.</li>
+      <li><strong>Trẻ từ cấp hai trở xuống</strong> chỉ nên dùng AI khi có bố mẹ ngồi cùng.</li>
+    </ul>
 
     <h3>AI có sẵn trong máy, khỏi cài thêm</h3>
     <ul class="checklist">
-      <li><strong>Siri AI trên iPhone và Mac</strong> (bản thử): nhớ ngữ cảnh qua nhiều câu hỏi, đọc được màn hình
-        (hỏi số kiện hành lý trên vé PDF, tóm 03 ý một bài báo đang mở), tìm trong tin nhắn, thư, ảnh. Vì còn là bản
-        thử, <strong>xem lại mọi thứ Siri sắp gửi, mua hoặc đặt</strong>. Tắt được việc Siri chuyển câu hỏi sang
-        ChatGPT trong phần cài đặt.</li>
-      <li><strong>Digup</strong> (Mac, miễn phí): tìm file theo điều bạn nhớ về nội dung, không cần nhớ tên file.
-        Phím tắt Command + Shift + Space.</li>
+      <li><strong>Siri AI trên iPhone và Mac</strong> (bản thử): hỏi được về thứ đang mở trên màn hình, ví dụ “vé này
+        cho mang mấy kiện hành lý?”, và tìm trong tin nhắn, thư, ảnh. Vì còn là bản thử, <strong>xem lại mọi thứ Siri sắp
+        gửi, mua hoặc đặt</strong>.</li>
+      <li><strong>Digup</strong> (Mac, miễn phí): tìm file theo điều bạn nhớ về nội dung, không cần nhớ tên file. Phím
+        tắt Command + Shift + Space.</li>
     </ul>
+
+    <div class="lam-ngay"><b>Làm thử ngay (15 phút mỗi tuần)</b>
+      <ol class="steps">
+        <li>Chọn một việc viết lách làm hằng ngày, ví dụ trả lời tin nhắn khách.</li>
+        <li>Cho AI soạn nháp, bạn sửa rồi mới gửi. Lưu cả bản nháp lẫn bản đã gửi vào một file ghi chú.</li>
+        <li>Cuối tuần dán cả hai bản vào AI và gõ: “So bản nháp của bạn với bản tôi đã gửi, rút ra 05 quy tắc viết theo
+          ý tôi.”</li>
+        <li>Chép 05 quy tắc đó vào phần hướng dẫn riêng của AI (ChatGPT: Cài đặt → Cá nhân hoá; Claude: Cài đặt → Hồ sơ).
+          Tuần sau làm lại với các bản mới.</li>
+      </ol>
+    </div>
 
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=yFtB-ekr8d4" target="_blank" rel="noopener">Justin Sung, 13/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=9Hwanevuhd8" target="_blank" rel="noopener">Jeff Su, 11/11/2026</a> ·
@@ -2507,33 +2492,44 @@ Không dùng từ "tuyệt vời"/"hàng đầu", không chèn emoji, không vi�
     <div class="tip">💰 Đừng vội trả phí — dùng thử bản free 1–2 tuần để biết mình thật sự cần tính năng nào trước
       khi nâng cấp.</div>
     <h3>Bản miễn phí đang bị thu hẹp: ví dụ Gemini (11/2026)</h3>
-    <p>Theo video của kênh AI Master (08/11/2026), từ ngày 9/10 tài khoản Gemini miễn phí chỉ còn một model nhẹ ở
-      chế độ tự động, các model mạnh bị khoá; trí nhớ trong một cuộc chat của bản miễn phí là 32.000 token, so với
-      128.000 ở gói rẻ nhất và 1 triệu ở gói cao. Google không công bố bản miễn phí được hỏi bao nhiêu lượt.</p>
-    <div class="tip">💡 Kết luận của tác giả: Gemini miễn phí đủ cho hỏi nhanh và việc trong Gmail, Drive; việc cần
-      suy luận dài thì dùng bản miễn phí của ChatGPT hoặc Claude. Tin “Gemini miễn phí không giới hạn” là sai.</div>
+    <p class="giup-gi"><b>Giúp gì:</b> biết bản miễn phí của Gemini còn làm được gì, để khỏi mất công với việc nó không
+      kham nổi.</p>
+    <p>Theo kênh AI Master (08/11/2026), từ tháng 10/2026 tài khoản Gemini miễn phí chỉ còn một model nhẹ, các model
+      mạnh bị khoá, và mỗi cuộc chat nhớ được ít chữ hơn hẳn bản trả phí. Tin “Gemini miễn phí không giới hạn” là sai.</p>
+    <div class="lam-ngay"><b>Làm thử ngay</b>
+      <ol class="steps">
+        <li>Hỏi nhanh, việc trong Gmail, Drive: dùng Gemini miễn phí là đủ.</li>
+        <li>Việc cần suy luận dài (soát hợp đồng, lập kế hoạch nhiều bước): mở bản miễn phí của ChatGPT hoặc Claude.</li>
+        <li>Thấy AI quên điều đã dặn ở đầu cuộc chat thì mở cuộc chat mới và dán lại yêu cầu.</li>
+      </ol>
+    </div>
 
-    <h3>AI chạy ngay trên máy tính, không tốn tiền, không gửi dữ liệu đi</h3>
-    <p>Ứng dụng <strong>LM Studio</strong> (Mac, Windows, Linux) cho tải một model về máy một lần, sau đó dùng được
-      cả khi ngắt mạng; tài liệu riêng không rời khỏi máy. Chọn model theo bộ nhớ máy:</p>
+    <h3>AI chạy ngay trên máy tính: không tốn tiền, không gửi dữ liệu đi</h3>
+    <p class="giup-gi"><b>Giúp gì:</b> dùng AI với tài liệu riêng mà tài liệu không rời khỏi máy, kể cả khi mất mạng,
+      không tốn tiền thuê bao.</p>
+    <p>Ứng dụng <strong>LM Studio</strong> (Mac, Windows, Linux) cho tải một model về máy một lần rồi dùng mãi. Đổi lại,
+      model chạy trên máy kém thông minh hơn bản trên mạng, và máy phải đủ bộ nhớ (RAM). Chọn cỡ model theo RAM:</p>
     <div class="card">
       <table class="course-table">
-        <tr><th style="width:34%">Bộ nhớ (RAM) của máy</th><th>Cỡ model nên thử</th></tr>
-        <tr><td>8 GB</td><td>Cỡ 3B đến 4B (B là tỷ tham số, số càng lớn càng thông minh và càng nặng)</td></tr>
+        <tr><th style="width:34%">RAM của máy</th><th>Cỡ model nên thử</th></tr>
+        <tr><td>8 GB</td><td>Cỡ 3B đến 4B (B là tỷ tham số; số càng lớn, model càng thông minh và càng nặng)</td></tr>
         <tr><td>16 GB</td><td>Cỡ 7B đến 8B</td></tr>
         <tr><td>32 GB trở lên</td><td>Cỡ 14B đến 30B</td></tr>
       </table>
     </div>
-    <ul class="checklist">
-      <li><strong>Hợp với:</strong> soạn và sửa văn bản, tóm tắt tài liệu riêng, đọc chữ trong ảnh chụp màn hình.</li>
-      <li><strong>Không hợp với:</strong> việc cần suy luận kỹ; model nhỏ vẫn có thể nói điều tài liệu không có, nên
-        mọi con số và trích dẫn phải kiểm lại.</li>
-      <li><strong>Máy chậm thì:</strong> đổi model nhỏ hơn, chọn bản nén thấp hơn, rút ngắn độ dài cuộc chat, đóng
-        ứng dụng khác. Cho cuộc chat dài hơn chỉ tốn thêm bộ nhớ, không làm model thông minh hơn.</li>
-    </ul>
-    <div class="tip">⚠️ Trên mạng có các bản model mở đã bị <strong>gỡ cơ chế từ chối</strong> (làm theo mọi lệnh).
-      Theo video của David Ondrej (02/11/2026), loại này làm theo cả lệnh xoá thư mục hệ thống, nên đừng cho nó quyền
-      chạy lệnh trên máy và đừng tải từ nguồn lạ.</div>
+    <div class="lam-ngay"><b>Làm thử ngay (20 phút)</b>
+      <ol class="steps">
+        <li>Xem máy có bao nhiêu RAM: Mac vào menu Táo → Giới thiệu về máy Mac; Windows vào Cài đặt → Hệ thống → Giới
+          thiệu.</li>
+        <li>Tải LM Studio từ trang chính thức lmstudio.ai, cài như app thường.</li>
+        <li>Trong app, tìm một model đúng cỡ ở bảng trên và bấm tải về.</li>
+        <li>Thử với việc hợp: tóm tắt tài liệu riêng, sửa câu chữ, đọc chữ trong ảnh chụp màn hình. Việc cần suy luận kỹ
+          thì vẫn dùng bản trên mạng; mọi con số và trích dẫn đều phải kiểm lại.</li>
+        <li>Máy chạy chậm thì đổi sang model nhỏ hơn và đóng bớt app khác.</li>
+      </ol>
+    </div>
+    <div class="tip">⚠️ Trên mạng có các bản model đã bị <strong>gỡ cơ chế từ chối</strong>, làm theo mọi lệnh, kể cả lệnh
+      xoá thư mục hệ thống. Đừng tải model từ nguồn lạ và đừng cho model quyền chạy lệnh trên máy.</div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=1iySkKc4tyw" target="_blank" rel="noopener">AI Master, Gemini miễn phí còn gì, 08/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=5VzlwYqXXgc" target="_blank" rel="noopener">AI Master, LM Studio, 19/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=9tOu4r-FiQI" target="_blank" rel="noopener">David Ondrej, 02/11/2026</a></div>
@@ -2546,27 +2542,25 @@ Không dùng từ "tuyệt vời"/"hàng đầu", không chèn emoji, không vi�
       là: <strong>không nhập</strong> mật khẩu, số căn cước, hợp đồng mật, dữ liệu khách hàng hay bí mật công ty vào
       bất kỳ chat AI nào — vì bạn không kiểm soát được toàn bộ vòng đời của dữ liệu sau khi gửi đi.</p>
     <h3>Chat ẩn danh không có nghĩa là đã xoá</h3>
-    <p>Chế độ chat tạm thời hay ẩn danh chỉ làm 03 việc: ẩn khỏi lịch sử của bạn, AI không nhớ sang lần sau, và hãng
-      cam kết không dùng để huấn luyện. <strong>Bản sao vẫn nằm trên máy chủ</strong> một thời gian. Theo video của
-      kênh Under30 (23/11/2026):</p>
-    <div class="card">
-      <table class="course-table">
-        <tr><th style="width:38%">Loại chat</th><th>Hãng giữ trong bao lâu</th></tr>
-        <tr><td>Chat tạm thời trên Gemini</td><td>Khoảng 60 ngày (trước đây 72 giờ)</td></tr>
-        <tr><td>Chat tạm thời trên ChatGPT, Claude</td><td>Tối đa 30 ngày</td></tr>
-        <tr><td>Chat thường trên Gemini</td><td>Mặc định 18 tháng, tối đa 36 tháng</td></tr>
-        <tr><td>Đoạn chat đã có người kiểm duyệt đọc</td><td>Có thể tới 03 năm, tách khỏi tài khoản</td></tr>
-      </table>
-    </div>
+    <p class="giup-gi"><b>Giúp gì:</b> biết thứ gì không được dán vào AI và 03 nút nên tắt, để chuyện riêng không nằm
+      lại trên máy chủ của hãng.</p>
+    <p>Chế độ chat tạm thời hay ẩn danh chỉ ẩn cuộc chat khỏi lịch sử của bạn, AI không nhớ sang lần sau, và hãng cam
+      kết không dùng để huấn luyện. <strong>Bản sao vẫn nằm trên máy chủ của hãng</strong> vài tuần tới vài tháng; chat
+      thường thì giữ lâu hơn nữa, đoạn chat đã có người kiểm duyệt đọc có thể bị giữ tới vài năm.</p>
     <ul class="checklist">
-      <li><strong>05 thứ không dán vào AI:</strong> (i) mật khẩu và mã OTP; (ii) căn cước, tài khoản ngân hàng;
-        (iii) tài liệu mật của công ty hoặc của khách; (iv) thông tin sức khoẻ, tài chính kèm danh tính; (v) thông
-        tin cá nhân của người khác.</li>
-      <li><strong>03 nút nên tắt:</strong> “Cải thiện mô hình cho mọi người” trên ChatGPT; dùng hoạt động để huấn
-        luyện trên Gemini (đặt tự xoá sau 03 tháng); “Giúp cải thiện Claude” trên Claude.</li>
-      <li><strong>Cẩn thận nút chia sẻ:</strong> năm 2025 hàng nghìn đoạn chat có đường dẫn chia sẻ đã hiện lên kết
-        quả tìm kiếm Google.</li>
+      <li><strong>05 thứ không dán vào AI:</strong> (i) mật khẩu và mã OTP (mã xác nhận gửi qua tin nhắn); (ii) căn
+        cước, tài khoản ngân hàng; (iii) tài liệu mật của công ty hoặc của khách; (iv) thông tin sức khoẻ, tài chính kèm
+        danh tính; (v) thông tin cá nhân của người khác.</li>
     </ul>
+    <div class="lam-ngay"><b>Làm thử ngay (05 phút)</b>
+      <ol class="steps">
+        <li>ChatGPT: Cài đặt → Kiểm soát dữ liệu → tắt “Cải thiện mô hình cho mọi người”.</li>
+        <li>Gemini: mở Hoạt động trong các ứng dụng Gemini → tắt lưu hoạt động, hoặc đặt tự xoá sau 03 tháng.</li>
+        <li>Claude: Cài đặt → Quyền riêng tư → tắt “Giúp cải thiện Claude”.</li>
+        <li>Trước khi bấm nút chia sẻ một cuộc chat, đọc lại xem có thông tin riêng không: năm 2025 hàng nghìn đường dẫn
+          chia sẻ đã hiện lên kết quả tìm kiếm Google.</li>
+      </ol>
+    </div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=dQQGFqbK2lw" target="_blank" rel="noopener">Under30, Gemini lưu chat ẩn danh, 23/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=wmS8r_agSzw" target="_blank" rel="noopener">VTV Index, 04/11/2026</a></div>
   </section>
@@ -2656,11 +2650,10 @@ Không dùng từ "tuyệt vời"/"hàng đầu", không chèn emoji, không vi�
 
   <section id="duong-lui">
     <h2><span class="num">11</span> Công cụ AI cũng có thể đóng cửa: giữ đường lui</h2>
-    <p>Năm 2026 nhiều công cụ AI nổi tiếng đã đóng. Theo video “Nghĩa địa AI 2026” của kênh Under30 (21/11/2026):
-      Sora của OpenAI ngừng ngày 24/3 vì tiền máy chủ khoảng 1 triệu USD mỗi ngày trong khi cả vòng đời chỉ thu khoảng
-      2,1 triệu USD; trình duyệt ChatGPT Atlas ngừng ngày 9/8; Character AI nộp đơn phá sản tháng 10; Notion Mail đóng
-      ngày 22/9. Ngay Claude Design, công cụ thiết kế riêng của Anthropic, cũng đóng ngày 14/12 để nhập vào app Claude
-      (xem tab “Claude &amp; Claude Code”, mục 6).</p>
+    <p class="giup-gi"><b>Giúp gì:</b> nhận ra sớm công cụ AI sắp đóng, để dữ liệu và cách làm của bạn không mất theo.</p>
+    <p>Năm 2026 nhiều công cụ AI nổi tiếng đã đóng, kể cả của hãng lớn: Sora của OpenAI, trình duyệt ChatGPT Atlas,
+      Notion Mail; Character AI nộp đơn phá sản. Ngay Claude Design của Anthropic cũng đóng ngày 14/12/2026 để nhập vào app
+      Claude (xem tab “Claude &amp; Claude Code”, mục 6).</p>
     <div class="card">
       <table class="course-table">
         <tr><th style="width:38%">05 dấu hiệu sắp đóng</th><th>Vì sao đáng lo</th></tr>
@@ -2671,12 +2664,16 @@ Không dùng từ "tuyệt vời"/"hàng đầu", không chèn emoji, không vi�
         <tr><td>Chỉ là dự án phụ của một tập đoàn</td><td>Dễ bị cắt khi tập đoàn đổi hướng</td></tr>
       </table>
     </div>
-    <p>Trúng từ 03 dấu hiệu trở lên thì chuẩn bị sẵn đường lui:</p>
-    <ul class="checklist">
-      <li><strong>Xuất dữ liệu định kỳ</strong> ra dạng phổ thông (Word, Excel, chữ thuần, ảnh gốc).</li>
-      <li><strong>Trả phí theo tháng</strong> với công cụ nhỏ, đừng mua gói năm.</li>
-      <li><strong>Ghi lại quy trình và câu lệnh</strong> đã dùng, để chuyển sang công cụ khác trong một buổi.</li>
-    </ul>
+    <div class="lam-ngay"><b>Làm thử ngay (30 phút)</b>
+      <ol class="steps">
+        <li>Liệt kê các công cụ AI bạn đang trả tiền hoặc đang lưu dữ liệu ở đó.</li>
+        <li>Đếm mỗi công cụ trúng mấy dấu hiệu ở bảng trên.</li>
+        <li>Công cụ trúng từ 03 dấu hiệu trở lên: xuất dữ liệu ra dạng phổ thông (Word, Excel, chữ thuần, ảnh gốc) ngay
+          tuần này, rồi đặt lịch nhắc xuất lại mỗi tháng.</li>
+        <li>Chuyển công cụ nhỏ sang trả theo tháng, đừng mua gói năm.</li>
+        <li>Chép quy trình và câu lệnh đang dùng vào một file, để chuyển sang công cụ khác trong một buổi.</li>
+      </ol>
+    </div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=NRJO125cKrQ" target="_blank" rel="noopener">Under30, Nghĩa địa AI 2026, 21/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=KmeOD4SkBXg" target="_blank" rel="noopener">Futurepedia, Claude Design sắp đóng, 20/11/2026</a></div>
   </section>
@@ -2940,40 +2937,41 @@ Hãy đóng vai người can ngăn: nêu 5 lý do không nên mua, và 3 phươn
 
   <section id="da-chon-model">
     <h2><span class="num">9</span> Chọn model và mức suy nghĩ cho đỡ tốn</h2>
-    <p>Trong cùng một hãng cũng có model to, model nhỏ. Model to giỏi hơn nhưng ăn hạn mức nhanh hơn nhiều lần, mà
-      phần lớn việc thường ngày model nhỏ làm ngang bằng. Kênh AI Master (09/11/2026) đưa cùng 10 đề bài cho 03 model
-      của Claude (Haiku nhỏ, Sonnet vừa, Opus lớn) và ghi kết quả:</p>
+    <p class="giup-gi"><b>Giúp gì:</b> làm được nhiều việc hơn trong cùng một gói trả phí, vì phần lớn việc thường ngày
+      model nhỏ làm ngang model lớn.</p>
+    <p>Trong cùng một hãng có model to, model nhỏ (Claude có Haiku nhỏ, Sonnet vừa, Opus lớn). Model to giỏi hơn nhưng
+      ăn hạn mức nhanh hơn nhiều lần, mà gói thuê bao dùng chung một hạn mức cho mọi model. Kênh AI Master (09/11/2026)
+      đưa cùng một bộ đề cho cả 03 model của Claude:</p>
     <div class="card">
       <table class="course-table">
-        <tr><th style="width:34%">Việc</th><th>Kết quả</th></tr>
-        <tr><td>Viết thư, đặt tên, mô tả sản phẩm, lên chiến dịch quảng cáo</td>
-          <td>Cả 03 model cho kết quả gần nhau. Dùng model nhỏ là đủ.</td></tr>
-        <tr><td>Đọc hợp đồng, soát bảng doanh số</td>
-          <td>Cả 03 đều bắt được chỗ mâu thuẫn; Opus xếp hạng rủi ro và nêu lập trường, Haiku bỏ sót vài tháng.</td></tr>
+        <tr><th style="width:38%">Việc</th><th>Nên chọn</th></tr>
+        <tr><td>Viết thư, đặt tên, mô tả sản phẩm, lên ý tưởng quảng cáo</td>
+          <td>Model nhỏ là đủ: cả 03 model cho kết quả gần nhau.</td></tr>
+        <tr><td>Đọc hợp đồng, soát bảng số</td>
+          <td>Model vừa trở lên: model nhỏ bỏ sót vài chỗ.</td></tr>
         <tr><td>Viết ứng dụng nhỏ</td>
-          <td>Bản của Haiku không chạy đúng; Sonnet và Opus đều chạy tốt. Việc viết mã nên bắt đầu từ Sonnet.</td></tr>
-        <tr><td>Giải toán</td><td>Cả 03 ra cùng đáp số.</td></tr>
+          <td>Bắt đầu từ model vừa: bản của model nhỏ không chạy đúng.</td></tr>
       </table>
     </div>
-    <div class="tip">💡 Nguyên tắc rút ra: <strong>bắt đầu bằng model nhỏ, chỉ nâng khi kết quả thiếu</strong>. Gói
-      thuê bao dùng chung một hạn mức tuần cho mọi model, nên chọn model nhỏ là để dành hạn mức cho việc khó.</div>
-
-    <h3>Model mạnh nhất không phải lúc nào cũng đáng dùng</h3>
     <ul class="checklist">
-      <li><strong>Chia theo giai đoạn việc.</strong> David Ondrej (13/11/2026) dùng model mạnh nhất của Claude
-        (Fable 5.2) cho việc chưa rõ hướng, soát lỗi, thiết kế lại; khi đã có kế hoạch thì chuyển sang Opus để làm.
-        Ngày đầu ông dùng Fable 88% thời gian, tới ngày thứ ba còn 26%, vì bị chặn hạn mức 53 lần.</li>
-      <li><strong>Mức suy nghĩ (effort) để ở “high” là đủ.</strong> Mức cao nhất chỉ dành cho điều tra sâu. Theo bài
-        đo của Ondrej (23/11/2026), nâng từ high lên extra high với Gemini chỉ thêm khoảng 01 điểm mà chi phí tăng 72%.
-        Model mạnh hay nghĩ quá lâu với việc ngắn thì hạ xuống “medium”.</li>
-      <li><strong>Tính tiền theo việc xong, không theo giá niêm yết.</strong> Model đắt hơn đôi khi xong việc với ít
-        lượt hơn, nên rẻ hơn tính trên mỗi việc.</li>
-      <li><strong>Mỗi model thắng một kiểu việc.</strong> Trong bài so cùng đề của Ondrej, Gemini 4 Neon thắng ở áp
-        phích và trang giới thiệu, Fable thắng ở cảnh 3D, GPT 6.2 Astra thắng ở logo và ảnh bìa video.</li>
+      <li><strong>Mức suy nghĩ (effort) để ở mức “cao” là đủ.</strong> Mức cao nhất chỉ dành cho việc cần điều tra sâu,
+        vì tốn hơn hẳn mà kết quả nhích không đáng kể. Việc ngắn mà model nghĩ quá lâu thì hạ xuống mức “vừa”.</li>
+      <li><strong>Việc chưa rõ hướng thì dùng model mạnh nhất để nghĩ</strong>; đã có kế hoạch thì chuyển sang model rẻ
+        hơn để làm.</li>
+      <li><strong>Tính tiền theo việc xong, đừng tính theo giá niêm yết</strong>: model đắt đôi khi xong việc với ít lượt
+        hơn, nên tính ra lại rẻ hơn.</li>
+      <li><strong>Model mạnh vẫn bịa</strong> khi không biết đáp án, nên vẫn phải kiểm chứng (xem tab “Khái niệm nền
+        tảng”, mục 9).</li>
     </ul>
-    <div class="tip">⚠️ Cũng theo bài đo trên, khi không biết đáp án, Gemini 4 Neon tự bịa ra câu trả lời khoảng 14%
-      số lần, Opus khoảng một nửa, Fable và GPT 6.2 Astra khoảng 60%. Model mạnh vẫn bịa, nên vẫn phải kiểm chứng
-      (xem tab “Khái niệm nền tảng”, mục 9).</div>
+    <div class="lam-ngay"><b>Làm thử ngay</b>
+      <ol class="steps">
+        <li>Mở cuộc chat mới, chọn model nhỏ nhất trong danh sách (Claude: Haiku; các hãng khác thường ghi chữ mini,
+          Flash hoặc Lite).</li>
+        <li>Giao việc thường ngày: viết thư, tóm tắt, đặt tên.</li>
+        <li>Kết quả thiếu ý hoặc sai thì chọn model lớn hơn và gửi lại đúng yêu cầu đó.</li>
+        <li>Ghi lại việc nào phải nâng model, lần sau chọn đúng từ đầu.</li>
+      </ol>
+    </div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=-l6H36dG1r8" target="_blank" rel="noopener">AI Master, Chọn model nào cho việc nào, 09/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=dSHSsMY8u88" target="_blank" rel="noopener">David Ondrej, Quy trình với Fable 5.2, 13/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=n-LwSQq3xYE" target="_blank" rel="noopener">David Ondrej, Gemini 4 Neon đấu Fable 5.2, 23/11/2026</a></div>
@@ -2981,17 +2979,24 @@ Hãy đóng vai người can ngăn: nêu 5 lý do không nên mua, và 3 phươn
 
   <section id="da-ra-cheo">
     <h2><span class="num">10</span> Rà chéo bằng AI hãng khác: kinh nghiệm thật</h2>
-    <p>Mục 3 đã nêu cách bắt AI này kiểm AI kia. Người dùng nhiều nhất trên YouTube bổ sung thêm mấy điều về
-      <strong>liều lượng</strong>:</p>
+    <p class="giup-gi"><b>Giúp gì:</b> bắt được lỗi của AI bằng một AI hãng khác, mà không sa vào rà đi rà lại mãi
+      không dứt.</p>
+    <p>Mục 3 đã nêu cách bắt AI này kiểm AI kia. Người dùng lâu năm bổ sung mấy điều về <strong>liều lượng</strong>:</p>
     <ul class="checklist">
-      <li><strong>Chỉ rà chéo việc lớn hoặc rủi ro cao.</strong> Ví dụ Claude viết, GPT rà. David Ondrej cho rằng
-        bước này bắt được khoảng 95% lỗi.</li>
-      <li><strong>Hỏi lại người viết.</strong> Đưa lời chê của AI rà sang cho AI đã viết và hỏi: “chỗ này phải sửa
-        thật, hay bên kia nghĩ quá?”.</li>
-      <li><strong>Đừng rà đi rà lại nhiều vòng.</strong> Bắt AI tìm lỗi mãi thì nó sẽ bịa ra lỗi để có cái mà báo.</li>
-      <li><strong>Chọn AI rà khác đội làm ra.</strong> Hai model khác hãng hiếm khi sai giống nhau, nên Ondrej dùng
-        Gemini để kiểm chéo bài của Claude và GPT.</li>
+      <li><strong>Chỉ rà chéo việc lớn hoặc rủi ro cao</strong>; việc vặt thì tự đọc lại là đủ.</li>
+      <li><strong>Chọn AI rà khác hãng với AI viết.</strong> Hai model khác hãng hiếm khi sai giống nhau.</li>
+      <li><strong>Hỏi lại AI đã viết</strong> trước khi sửa theo lời chê.</li>
+      <li><strong>Rà một hai vòng là đủ.</strong> Bắt AI tìm lỗi mãi thì nó sẽ bịa ra lỗi để có cái mà báo.</li>
     </ul>
+    <div class="lam-ngay"><b>Làm thử ngay</b>
+      <ol class="steps">
+        <li>Làm xong một bản bằng Claude (hoặc ChatGPT), chép toàn bộ.</li>
+        <li>Mở AI của hãng khác, dán vào và gõ: “Tìm tối đa 05 lỗi nghiêm trọng nhất trong bài này, mỗi lỗi chỉ rõ câu
+          nào và vì sao.”</li>
+        <li>Dán danh sách lỗi về AI đã viết, hỏi: “Lỗi nào phải sửa thật, lỗi nào bên kia nghĩ quá?”</li>
+        <li>Sửa những lỗi cả hai cùng đồng ý, rồi dừng.</li>
+      </ol>
+    </div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=F8rc-ULd4_4" target="_blank" rel="noopener">David Ondrej, 15.700 phiên làm việc, 01/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=45-qbcAeUbM" target="_blank" rel="noopener">David Ondrej, Nhiều skill tác tử càng kém, 10/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=dSHSsMY8u88" target="_blank" rel="noopener">David Ondrej, 13/11/2026</a></div>
@@ -3219,58 +3224,65 @@ claude</code>
 
   <section id="claude-thuc-chien">
     <h2><span class="num">5</span> Kinh nghiệm thực chiến với Claude Code</h2>
-    <p>Kênh AI Master gói hơn 1.000 giờ dùng Claude Code vào 06 cấp độ (05/11/2026). Bảng dưới giữ phần dùng được
-      ngay:</p>
+    <p class="giup-gi"><b>Giúp gì:</b> dùng Claude Code (AI tự sửa file trên máy bạn) mà không làm hỏng dự án và không
+      cạn hạn mức giữa chừng.</p>
+    <p>Kênh AI Master gói kinh nghiệm hơn 1.000 giờ dùng Claude Code thành các cấp dưới đây; David Ondrej bổ sung cách soát
+      của người chạy hàng nghìn phiên.</p>
     <div class="card">
       <table class="course-table">
         <tr><th style="width:24%">Cấp</th><th>Việc nên làm</th></tr>
         <tr><td><strong>1 · Giữ an toàn</strong></td>
-          <td>Lưu một mốc Git trước mỗi phiên và đọc từng thay đổi trước khi đồng ý, vì Claude Code sửa nhiều file một
-            lúc. File CLAUDE.md chỉ ghi quyết định cụ thể (dùng công cụ nào, lệnh kiểm thử, thư mục cấm sửa); không
-            ghi mật khẩu hay khoá API.</td></tr>
+          <td>Trước mỗi phiên lưu một mốc Git (bản chụp cả dự án để quay lại khi hỏng) và đọc từng thay đổi trước khi đồng
+            ý. File CLAUDE.md (sổ dặn dò Claude đọc đầu mỗi phiên) chỉ ghi quyết định cụ thể: dùng công cụ nào, lệnh kiểm
+            thử nào, thư mục nào cấm sửa; không ghi mật khẩu.</td></tr>
         <tr><td><strong>2 · Lập kế hoạch</strong></td>
-          <td>Việc đụng nhiều file thì bật chế độ lập kế hoạch (Shift + Tab). Đọc kế hoạch như đọc đề xuất của người
-            mới: bước nào mơ hồ hoặc không có cách kiểm thì trả lại. Yêu cầu nên nêu tên file và tiêu chí hoàn thành.</td></tr>
+          <td>Việc sửa nhiều file thì bật chế độ lập kế hoạch. Đọc kế hoạch như đọc đề xuất của người mới: bước nào mơ hồ
+            hoặc không có cách kiểm thì trả lại.</td></tr>
         <tr><td><strong>3 · Tự kiểm</strong></td>
-          <td>Viết bài kiểm thử trước rồi mới viết mã; cài hook để tự chạy kiểm sau mỗi lần sửa.</td></tr>
-        <tr><td><strong>4–5 · Giữ hạn mức</strong></td>
-          <td>Hạn mức tính theo từng khoảng 05 giờ cộng giới hạn tuần. Mỗi việc một phiên mới; gõ <code>/context</code>
-            để xem phiên đang tốn bao nhiêu. Agent phụ và worktree chỉ hợp với việc hẹp, kiểm được, vì mỗi agent phụ ăn
-            hạn mức nhanh gấp nhiều lần.</td></tr>
-        <tr><td><strong>6 · Biết lúc tự làm</strong></td>
-          <td>Sửa ba dòng mà bạn đã biết cách viết thì tự gõ, vì giải thích cho Claude còn lâu hơn và tốn token hơn.</td></tr>
+          <td>Bảo Claude viết phép kiểm trước rồi mới viết mã; cài hook (lệnh tự chạy sau mỗi lần sửa) để phép kiểm chạy
+            tự động.</td></tr>
+        <tr><td><strong>4 · Giữ hạn mức</strong></td>
+          <td>Mỗi việc một phiên mới. Agent phụ (subagent, trợ lý con do Claude tự mở) chỉ hợp với việc hẹp, kiểm được, vì
+            mỗi agent phụ ăn hạn mức nhanh gấp nhiều lần.</td></tr>
+        <tr><td><strong>5 · Biết lúc tự làm</strong></td>
+          <td>Sửa ba dòng mà bạn đã biết cách viết thì tự gõ: giải thích cho Claude còn lâu hơn.</td></tr>
       </table>
     </div>
 
-    <h3>Quy trình soát của người chạy 15.700 phiên</h3>
+    <h3>Cách soát của người chạy hàng nghìn phiên</h3>
     <ul class="checklist">
-      <li><strong>Mỗi phiên một nhiệm vụ</strong>, đặt tên từng phiên để biết đang làm gì.</li>
-      <li><strong>Có lỗi thì tái hiện như người dùng thật trước khi sửa</strong>; đổi giao diện thì bắt gửi ảnh chụp
-        màn hình.</li>
-      <li><strong>Dặn trả lời ngắn và “đừng nghĩ quá”</strong> trong file hướng dẫn (CLAUDE.md hoặc agents.md), vì agent
-        hay làm lâu hơn cần thiết và hay đề xuất sửa cả lỗi hiếm gặp.</li>
-      <li><strong>Agent phụ chỉ cho việc rõ ràng, song song, lặp lại</strong> (ví dụ phân loại 2.000 tài liệu). Việc
-        phát triển thường có bất ngờ, giao cho một agent mạnh nhất làm tuần tự.</li>
-      <li><strong>Người giữ quyết định về kiến trúc, tên gọi và hướng đi.</strong> Người không biết mình cần xây gì
-        thì AI cũng xây ra thứ kém.</li>
+      <li><strong>Có lỗi thì bắt Claude tái hiện lỗi như người dùng thật trước khi sửa</strong>; đổi giao diện thì bắt
+        gửi ảnh chụp màn hình.</li>
+      <li><strong>Dặn trả lời ngắn và “đừng nghĩ quá”</strong> trong CLAUDE.md, vì agent hay làm lâu hơn cần thiết và hay
+        đề xuất sửa cả lỗi hiếm gặp.</li>
+      <li><strong>Agent phụ chỉ cho việc rõ ràng, song song, lặp lại</strong>, ví dụ phân loại hàng nghìn tài liệu. Việc
+        làm app thường có bất ngờ, nên giao cho một agent làm tuần tự.</li>
+      <li><strong>Người giữ quyết định về hướng đi.</strong> Người không biết mình cần xây gì thì AI cũng xây ra thứ kém.</li>
     </ul>
 
     <h3>Tự dựng app nhỏ thay gói thuê bao</h3>
-    <p>Kênh AI Master (23/11/2026) dựng 04 app (đồng hồ tập trung, theo dõi các khoản thuê bao, sổ tập gym, bảng nhỏ ở
-      tai thỏ MacBook) chỉ bằng mô tả thứ muốn thấy trên màn hình, vừa đủ trong gói 20 USD mỗi tháng nếu mỗi app một
-      phiên. Cái giá phải biết trước:</p>
+    <p>Chỉ cần tả thứ muốn thấy trên màn hình, Claude dựng được app nhỏ dùng riêng: đồng hồ tập trung, sổ theo dõi các khoản
+      thuê bao, sổ tập gym (theo kênh AI Master, 23/11/2026). Cái giá phải biết trước:</p>
     <ul class="checklist">
-      <li>Không đồng bộ giữa các máy; dữ liệu nằm trong trình duyệt nên xoá dữ liệu trình duyệt là mất. Phải có nút
-        xuất, nhập dữ liệu.</li>
-      <li>Không ai hỗ trợ khi hỏng. Thứ còn đáng trả tiền: đồng bộ và sao lưu, cộng đồng, và bên chịu trách nhiệm khi
-        mất dữ liệu.</li>
-      <li>App cần đăng nhập và lưu dữ liệu thật thì trang Claude dựng ban đầu chưa đủ: phải nối thêm một nền tảng có cơ
-        sở dữ liệu (ví dụ trong video là Softr qua MCP), rồi thử đăng nhập bằng tài khoản khách xem có lộ dữ liệu của
-        người khác không.</li>
+      <li>Dữ liệu nằm trong trình duyệt, không đồng bộ giữa các máy; xoá dữ liệu trình duyệt là mất. Phải có nút xuất,
+        nhập dữ liệu.</li>
+      <li>Không ai hỗ trợ khi hỏng. Thứ còn đáng trả tiền: đồng bộ và sao lưu, và bên chịu trách nhiệm khi mất dữ liệu.</li>
+      <li>App cần đăng nhập và lưu dữ liệu thật thì phải nối thêm một dịch vụ có cơ sở dữ liệu, rồi thử đăng nhập bằng
+        một tài khoản khác xem có lộ dữ liệu của người khác không.</li>
     </ul>
-    <div class="tip">🔐 Cho Claude Code quyền vào một máy chủ thuê riêng (VPS) thì việc đầu tiên là bắt nó khoá máy
-      lại: cập nhật hệ thống, tường lửa chỉ mở cửa cần thiết, tắt đăng nhập bằng mật khẩu, chặn dò mật khẩu. Theo
-      David Ondrej (08/11/2026), Claude Code làm xong việc này trong khoảng 2,5 phút.</div>
+    <div class="tip">🔐 Cho Claude Code quyền vào một máy chủ thuê riêng (VPS) thì việc đầu tiên là bắt nó khoá máy lại:
+      cập nhật hệ thống, tường lửa (bộ lọc chỉ mở đúng cửa cần dùng), tắt đăng nhập bằng mật khẩu, chặn dò mật khẩu.</div>
+
+    <div class="lam-ngay"><b>Làm thử ngay (cho một việc sửa app)</b>
+      <ol class="steps">
+        <li>Mỗi việc mở một phiên Claude Code mới, đặt tên phiên theo việc.</li>
+        <li>Bấm Shift + Tab tới khi dòng dưới cùng hiện chữ plan mode, rồi tả việc kèm tên file và tiêu chí “thế nào là
+          xong”.</li>
+        <li>Đọc kế hoạch Claude trình; bước nào mơ hồ hoặc không có cách kiểm thì bảo lập lại kế hoạch.</li>
+        <li>Duyệt rồi cho làm; xong gõ <code>/context</code> để xem phiên đã tốn bao nhiêu.</li>
+        <li>Cuối phiên bảo Claude: “Ghi vào CLAUDE.md các quyết định vừa chốt.”</li>
+      </ol>
+    </div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=ec0StkHdO18" target="_blank" rel="noopener">AI Master, 1.000 giờ dùng Claude Code, 05/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=F8rc-ULd4_4" target="_blank" rel="noopener">David Ondrej, 15.700 phiên, 01/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=7-Tj5qaOUbc" target="_blank" rel="noopener">David Ondrej, Tự dựng Superbot, 16/11/2026</a> ·
@@ -3281,42 +3293,50 @@ claude</code>
 
   <section id="claude-app-moi">
     <h2><span class="num">6</span> App Claude bản mới (11/2026): tính năng đáng dùng</h2>
+    <p class="giup-gi"><b>Giúp gì:</b> biết app Claude bản mới làm được gì ngoài chat, để khỏi mở thêm app khác cho slide,
+      bảng tính, sơ đồ.</p>
     <p>Tháng 11/2026 app Claude trên máy tính được làm lại. Theo các video của Futurepedia và The AI Advantage:</p>
     <div class="card">
       <table class="course-table">
         <tr><th style="width:30%">Tính năng</th><th>Dùng để làm gì</th></tr>
-        <tr><td><strong>02 tab: Home và Code</strong></td><td>Home gộp chat và Cowork, chỉ cần nói bằng lời thường;
-          Code dành cho Claude Code.</td></tr>
-        <tr><td><strong>Artifacts 05 dạng</strong></td><td>Tài liệu, slide (xuất PowerPoint), thiết kế, bảng điều khiển
-          lấy số liệu thật qua kết nối, và đồ hoạ chuyển động.</td></tr>
-        <tr><td><strong>Sheets, Whiteboard, Data</strong></td><td>Bảng tính kiểu Google Sheets nhưng thiếu bảng tổng hợp
-          pivot và macro; bảng trắng để bày sơ đồ, lên ý tưởng; Data dựng bảng điều khiển từ số liệu. Mọi gói trả phí
-          đều dùng được.</td></tr>
-        <tr><td><strong>Side chat, Fork, Split view</strong></td><td>Hỏi nhanh không lưu; sao một cuộc chat sang hướng
-          mới; xem nhiều phiên cạnh nhau.</td></tr>
-        <tr><td><strong>Lệnh /goal</strong></td><td>Đặt đích để Claude tự kiểm tới khi xong. Đích phải đo được, tránh
-          viết mơ hồ kiểu “làm cho tốt”.</td></tr>
-        <tr><td><strong>Giữ máy thức, phiên đám mây</strong></td><td>Phiên chạy trên đám mây vẫn làm tiếp khi gập laptop.</td></tr>
-        <tr><td><strong>Plugin cho cửa hàng nhỏ</strong></td><td>44 kỹ năng dựng sẵn cho tài chính, bán hàng, marketing,
-          chăm sóc khách; nối Gmail, Lịch để đọc dữ liệu thật (xem tab “AI Agent (Agentic)”, mục 9).</td></tr>
+        <tr><td><strong>02 tab: Home và Code</strong></td><td>Home là nơi chat và giao việc nhiều bước bằng lời thường (gộp
+          cả Cowork, chế độ Claude tự làm việc trên máy); Code dành cho Claude Code.</td></tr>
+        <tr><td><strong>Artifacts</strong> (sản phẩm Claude làm ra ngay trong chat)</td><td>Tài liệu, slide xuất được sang
+          PowerPoint, bản thiết kế, bảng điều khiển lấy số liệu thật, hình động.</td></tr>
+        <tr><td><strong>Sheets, Whiteboard, Data</strong></td><td>Bảng tính (chưa có bảng tổng hợp và chuỗi thao tác tự động
+          như Excel); bảng trắng để vẽ sơ đồ, lên ý tưởng; Data dựng bảng điều khiển từ số liệu. Mọi gói trả phí đều dùng
+          được.</td></tr>
+        <tr><td><strong>Side chat, Fork, Split view</strong></td><td>Side chat: hỏi nhanh bên lề, không lưu. Fork: tách một
+          cuộc chat thành nhánh mới để thử hướng khác mà không hỏng bản đang có. Split view: xem nhiều phiên cạnh nhau.</td></tr>
+        <tr><td><strong>Lệnh /goal</strong></td><td>Đặt đích để Claude tự làm và tự kiểm tới khi đạt. Đích phải đo được, ví dụ
+          “bảng đủ 12 tháng, cột tổng khớp”; tránh viết “làm cho tốt”.</td></tr>
+        <tr><td><strong>Phiên đám mây</strong></td><td>Việc giao cho phiên chạy trên đám mây vẫn làm tiếp khi gập laptop.</td></tr>
+        <tr><td><strong>Plugin cho cửa hàng nhỏ</strong></td><td>Bộ kỹ năng dựng sẵn cho tài chính, bán hàng, marketing, chăm
+          sóc khách; nối Gmail, Lịch để đọc dữ liệu thật (xem tab “AI Agent (Agentic)”, mục 9).</td></tr>
       </table>
     </div>
-    <div class="tip">💡 Bảng tính của Claude chưa cần chuyển sang: tác giả The AI Advantage giao cùng một việc cho Claude
-      Sheets và Google Sheets, kết quả gần như nhau, riêng phần chia sẻ cho người khác thì Google Sheets tốt hơn hẳn.</div>
+    <div class="tip">💡 Bảng tính của Claude chưa cần chuyển sang: giao cùng một việc, kết quả gần như Google Sheets, riêng
+      phần chia sẻ cho người khác thì Google Sheets tốt hơn hẳn.</div>
 
     <h3>Claude Design chuyển vào app Claude từ 14/12/2026</h3>
-    <p>Trang thiết kế riêng Claude Design đóng ngày 14/12 và sau đó chỉ còn đọc được. Ai đang có dự án ở đó cần làm
-      ngay: bấm <strong>Move</strong> trên dải thông báo, hoặc vào Artifacts → Design → dấu ba chấm → “move from
-      standalone”. Bộ màu và kiểu chữ (hệ thống thiết kế) cũng là một dự án, phải chuyển thì mới dùng tiếp được.
-      <strong>Không chuyển được</strong>: lịch sử chat, bình luận, đường dẫn công khai, lời mời qua email.</p>
+    <p>Trang thiết kế riêng Claude Design đóng ngày 14/12/2026, sau đó chỉ còn đọc được. Ai đang có dự án ở đó cần chuyển
+      trước ngày này. <strong>Không chuyển được</strong>: lịch sử chat, bình luận, đường dẫn công khai, lời mời qua email.</p>
     <ul class="checklist">
-      <li><strong>Đưa mẫu cụ thể</strong> (ảnh chụp, trang web) và chỉ rõ lấy gì từ mỗi mẫu: thanh menu, kiểu chữ hay
-        hiệu ứng thẻ.</li>
-      <li><strong>Xin 06 hướng khác nhau</strong> cho trang chủ trước khi dựng, rồi dùng bảng Tweaks bật tắt kiểu chữ,
-        nút, màu nhấn mà không phải gõ lại yêu cầu.</li>
+      <li><strong>Đưa mẫu cụ thể</strong> (ảnh chụp, trang web) và chỉ rõ lấy gì từ mỗi mẫu: thanh menu, kiểu chữ hay hiệu
+        ứng thẻ.</li>
+      <li><strong>Xin vài hướng khác nhau</strong> cho trang chủ trước khi dựng, rồi dùng bảng Tweaks bật tắt kiểu chữ, nút,
+        màu nhấn mà không phải gõ lại yêu cầu.</li>
       <li><strong>Giữ vài chuyển động nhẹ và một điểm nhấn chính</strong>; thêm hiệu ứng khắp nơi là trang thành rối.</li>
       <li>Thiết kế xong mà cần lưu dữ liệu thật thì chuyển sang Claude Code để dựng app.</li>
     </ul>
+    <div class="lam-ngay"><b>Làm thử ngay (nếu đang có dự án ở Claude Design)</b>
+      <ol class="steps">
+        <li>Mở Claude Design, bấm <strong>Move</strong> trên dải thông báo đầu trang.</li>
+        <li>Không thấy dải thông báo: vào Artifacts → Design → dấu ba chấm → “move from standalone”.</li>
+        <li>Chuyển cả bộ màu và kiểu chữ (hệ thống thiết kế): bộ này cũng là một dự án, không chuyển thì mất.</li>
+        <li>Chép riêng ra file những thứ không chuyển được mà còn cần, như bình luận góp ý.</li>
+      </ol>
+    </div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=tM0dwXhOv2o" target="_blank" rel="noopener">Futurepedia, Claude 2.0, 04/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=SDipcfxxa8s" target="_blank" rel="noopener">The AI Advantage, Bảng trắng và bảng tính, 14/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=KmeOD4SkBXg" target="_blank" rel="noopener">Futurepedia, Claude Design sắp đóng, 20/11/2026</a> ·
@@ -3331,9 +3351,9 @@ claude</code>
 
   <div class="subwrap" id="sub-noidung" hidden>
 
-  <p class="lead-note"><b>Tab này dành cho người làm ảnh, video bán hàng hoặc nội dung mạng xã hội</b> bằng AI. Nội dung
-    tổng hợp từ các video hướng dẫn trên YouTube tháng 11/2026; mỗi mục ghi rõ lấy từ video nào. Số liệu về chi phí
-    và hạn mức là lời của tác giả video, nhiều video có nhà tài trợ, nên coi là mốc tham khảo chứ không phải bảng giá.</p>
+  <p class="lead-note"><b>Tab này dành cho người làm ảnh, video bán hàng hoặc bài đăng mạng xã hội bằng AI.</b> Mỗi mục
+    mở bằng việc nó giúp được gì và kết bằng các bước làm thử; nội dung tổng hợp từ video hướng dẫn trên YouTube, mỗi mục
+    ghi rõ lấy từ video nào. Nhiều video có nhà tài trợ, nên con số trong đó chỉ là mốc tham khảo.</p>
 
   <nav class="toc" aria-label="Mục lục">
     <h2>Mục lục</h2>
@@ -3350,18 +3370,25 @@ claude</code>
 
   <section id="nd-nguyen-tac">
     <h2><span class="num">1</span> 03 nguyên tắc chung</h2>
+    <p class="giup-gi"><b>Giúp gì:</b> ảnh, video do AI làm bớt nhạt và bớt sai, vì AI được dẫn bằng mẫu tốt và được
+      duyệt từng bước.</p>
     <ul class="checklist">
-      <li><strong>Đưa mẫu đã kiểm chứng, đừng bắt AI nghĩ từ số 0.</strong> AI chỉ đoán chữ kế tiếp nên mặc định cho ra
-        kết quả an toàn và nhạt. Nate Herk cho AI xem từng khung hình của 27 video ngắn đã chạy tốt, rút ra luật về
-        nhịp cảnh, hiệu ứng, âm lượng, đóng thành Skill; từ đó thả video quay thô vào là ra bản dựng giống đội dựng
-        chuyên nghiệp.</li>
-      <li><strong>Giao việc như giao cho người làm thuê.</strong> Người nêu mục tiêu và điểm dừng để duyệt; AI tự chọn
-        cách làm nhưng <strong>phải trình kế hoạch trước khi tạo</strong>. Ra kết quả thì soát và yêu cầu sửa như với
-        một nhân viên dựng.</li>
-      <li><strong>Chia vai: một AI nghĩ, một AI vẽ.</strong> Claude đọc hồ sơ thương hiệu, nghĩ ý tưởng, viết lệnh; công
-        cụ tạo ảnh hoặc video chỉ làm đúng phần vẽ. Để công cụ vẽ tự đọc hết các file quy tắc thì tốn hạn mức gấp
-        nhiều lần.</li>
+      <li><strong>Đưa mẫu đã chạy tốt, đừng bắt AI nghĩ từ số 0.</strong> Tự nghĩ thì AI cho ra kết quả an toàn và nhạt.
+        Cho AI xem các bài đăng hay video từng được nhiều người xem, bảo nó rút ra luật về nhịp cảnh, chữ, nhạc, rồi làm
+        theo luật đó.</li>
+      <li><strong>Giao việc như giao cho thợ.</strong> Nêu mục tiêu, bắt AI <strong>trình kế hoạch trước khi tạo</strong>;
+        ra kết quả thì soát và yêu cầu sửa như với một nhân viên.</li>
+      <li><strong>Một AI nghĩ, một AI vẽ.</strong> Claude hoặc ChatGPT nghĩ ý tưởng và viết lệnh vẽ; công cụ tạo ảnh hoặc
+        video chỉ làm phần vẽ. Để công cụ vẽ tự đọc hết tài liệu thì tốn hạn mức gấp nhiều lần.</li>
     </ul>
+    <div class="lam-ngay"><b>Làm thử ngay (10 phút)</b>
+      <ol class="steps">
+        <li>Chọn 03 bài đăng của bạn (hoặc của cửa hàng cùng ngành) từng được nhiều người xem nhất.</li>
+        <li>Đưa cho Claude hoặc ChatGPT và gõ: “Rút ra 05 điểm chung của các bài này: câu mở đầu, màu, chữ, nhịp, lời kêu
+          gọi mua.”</li>
+        <li>Lưu 05 điểm đó thành file “luật bài đăng”. Mỗi lần nhờ AI làm bài mới thì đính kèm file này.</li>
+      </ol>
+    </div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=R_E7aydlGBA" target="_blank" rel="noopener">Under30, Nate Herk, 04/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=gGscsK57CE0" target="_blank" rel="noopener">AI Master, Quảng cáo video từ ảnh sản phẩm, 01/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=quFAco7O2gc" target="_blank" rel="noopener">Under30, Claude Code thiết kế ấn phẩm, 07/11/2026</a></div>
@@ -3369,60 +3396,59 @@ claude</code>
 
   <section id="nd-anh">
     <h2><span class="num">2</span> Ảnh quảng cáo không lộ vẻ máy làm</h2>
-    <p>Kênh Under30 (07/11/2026) dựng một “giám đốc sáng tạo” bằng Claude Code cho ảnh đăng bài. Agent cần 03 file
-      riêng:</p>
-    <ol class="steps">
-      <li><strong>Hồ sơ thương hiệu</strong>: bán gì, cho ai, giọng nói thế nào.</li>
-      <li><strong>Quy tắc hình ảnh của thương hiệu</strong>: màu, logo, kiểu chữ.</li>
-      <li><strong>Nguyên tắc thiết kế chung</strong>: khoảng cách, thứ bậc chữ to chữ nhỏ, độ tương phản.</li>
-    </ol>
+    <p class="giup-gi"><b>Giúp gì:</b> làm ảnh đăng bài có ý tưởng riêng, không rối, không chép sát ảnh của người khác.</p>
+    <p>Kênh Under30 (07/11/2026) thử 03 cách làm ảnh quảng cáo bằng AI:</p>
     <div class="card">
       <table class="course-table">
-        <tr><th style="width:34%">Cách đã thử</th><th>Kết quả</th></tr>
-        <tr><td>Để AI tự làm ngay</td><td>Ảnh rối vì thừa chữ, thừa chi tiết, không có thứ bậc.</td></tr>
-        <tr><td>Lấy ảnh mẫu từ Pinterest rồi đổi người, đổi tư thế</td><td>Đẹp nhưng quá giống bản gốc, có rủi ro đạo
-          ý tưởng.</td></tr>
-        <tr><td><strong>AI tự đề xuất 10 hướng sáng tạo, tự chấm điểm, chọn một hướng rồi mới viết lệnh vẽ</strong></td>
+        <tr><th style="width:38%">Cách đã thử</th><th>Kết quả</th></tr>
+        <tr><td>Để AI tự làm ngay</td><td>Ảnh rối vì thừa chữ, thừa chi tiết, không có chỗ nào nổi bật.</td></tr>
+        <tr><td>Lấy ảnh mẫu trên mạng rồi đổi người, đổi tư thế</td><td>Đẹp nhưng quá giống bản gốc, dễ bị coi là chép ý
+          tưởng.</td></tr>
+        <tr><td><strong>AI tự đề xuất nhiều hướng, tự chấm điểm, chọn một hướng rồi mới viết lệnh vẽ</strong></td>
           <td>Ảnh độc đáo, có chơi chữ và ẩn dụ hình ảnh. Tác giả chọn cách này.</td></tr>
       </table>
     </div>
-    <ul class="checklist">
-      <li><strong>Đừng gửi kèm ảnh mẫu cho công cụ vẽ</strong>: ảnh ra sẽ chép sát mẫu.</li>
-      <li><strong>Logo, số điện thoại, website thì chèn sau</strong> bằng Claude cho đúng tỷ lệ; chữ trên ảnh do AI vẽ
-        vẫn khó kiểm soát.</li>
-      <li><strong>Ảnh động GIF</strong> (ChatGPT tạo được từ 11/2026): khi làm động, model vẽ lại khuôn mặt nên dễ lệch nét
-        người thật. Dặn rõ <strong>chỉ làm động đồ vật, giữ nguyên mặt người</strong>.</li>
-      <li>Dựng luồng này mất khoảng 02 ngày; sau đó mới dùng hằng ngày được.</li>
-    </ul>
+    <div class="lam-ngay"><b>Làm thử ngay (cách thứ 03)</b>
+      <ol class="steps">
+        <li>Soạn 03 đoạn chữ ngắn: hồ sơ cửa hàng (bán gì, cho ai, giọng nói thế nào); quy tắc hình ảnh (màu, logo, kiểu
+          chữ); nguyên tắc thiết kế chung (chữ to chữ nhỏ, khoảng trống, độ tương phản).</li>
+        <li>Đưa cả 03 đoạn cho Claude hoặc ChatGPT và gõ: “Đề xuất 10 hướng sáng tạo cho ảnh quảng cáo [tên sản phẩm], tự
+          chấm điểm từng hướng, chọn hướng tốt nhất rồi viết lệnh vẽ.”</li>
+        <li>Dán lệnh vẽ vào công cụ tạo ảnh. <strong>Đừng gửi kèm ảnh mẫu của người khác</strong>: ảnh ra sẽ chép sát mẫu.</li>
+        <li>Logo, số điện thoại, địa chỉ thì chèn sau bằng Canva hoặc phần mềm sửa ảnh, vì chữ do AI vẽ hay sai.</li>
+        <li>Muốn làm ảnh động (GIF, ảnh ngắn tự lặp): dặn rõ “chỉ làm động đồ vật, giữ nguyên mặt người”, vì khi làm động
+          AI hay vẽ lệch mặt người thật.</li>
+      </ol>
+    </div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=quFAco7O2gc" target="_blank" rel="noopener">Under30, Claude Code thiết kế ấn phẩm, 07/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=5LkRDoGVook" target="_blank" rel="noopener">The AI Advantage, ChatGPT Images 2.6, 07/11/2026</a></div>
   </section>
 
   <section id="nd-video-qc">
     <h2><span class="num">3</span> Video quảng cáo từ ảnh sản phẩm</h2>
-    <h3>Từ vài tấm ảnh sản phẩm thật</h3>
-    <ol class="steps">
-      <li>Đính vài ảnh sản phẩm thật, viết yêu cầu như một bản giao việc: mục tiêu, khổ video dọc 15 đến 20 giây, điểm
-        dừng để duyệt bản cắt đầu.</li>
-      <li>AI tra ví dụ quảng cáo đang chạy, đề xuất 03 hướng (mỗi hướng có đoạn mở đầu và danh sách cảnh), chọn một hướng
-        kèm lý do, rồi lập kế hoạch từng cảnh.</li>
-      <li><strong>Soát bằng cách đặt ảnh gốc, khung hình AI tạo và video cuối cạnh nhau</strong>, phóng to nhãn chữ nhỏ
-        và hình dáng sản phẩm. Nhãn hay hình dáng đổi giữa các cảnh là hỏng.</li>
-      <li>Xin thêm 03 đoạn mở đầu để thử A/B: hai bản chỉ khác đoạn mở đầu, giữ nguyên phần còn lại, rồi xem bản nào
-        nhiều người xem hết hơn.</li>
-    </ol>
-    <h3>Từ một video bán hàng đang lan truyền</h3>
-    <p>Kênh Under30 (16/11/2026) tải một video bán hàng đang nổi trên TikTok lên công cụ Dreamina, cho AI bóc cấu trúc
-      (mở đầu, thân, kết, nhịp), rồi viết kịch bản mới theo đúng cấu trúc đó cho sản phẩm của mình. Tính năng tách chuyển
-      động từ clip mẫu giúp nhân vật AI cử động tự nhiên hơn. Bản cuối ghép trong CapCut, thêm nhạc và tiếng động.</p>
+    <p class="giup-gi"><b>Giúp gì:</b> có video quảng cáo ngắn từ vài tấm ảnh sản phẩm thật, không cần quay.</p>
+    <div class="lam-ngay"><b>Làm thử ngay: từ vài tấm ảnh sản phẩm</b>
+      <ol class="steps">
+        <li>Đính vài ảnh sản phẩm thật, viết yêu cầu như một bản giao việc: mục tiêu, video dọc 15 đến 20 giây, dừng lại
+          cho bạn duyệt bản cắt đầu.</li>
+        <li>Bảo AI đề xuất 03 hướng (mỗi hướng có đoạn mở đầu và danh sách cảnh), chọn một hướng kèm lý do, rồi lập kế
+          hoạch từng cảnh.</li>
+        <li><strong>Soát bằng cách đặt ảnh gốc, khung hình AI tạo và video cuối cạnh nhau</strong>, phóng to nhãn chữ nhỏ
+          và hình dáng sản phẩm. Nhãn hay hình dáng đổi giữa các cảnh là hỏng.</li>
+        <li>Xin thêm 03 đoạn mở đầu khác, đăng hai bản chỉ khác đoạn mở đầu, rồi xem bản nào được xem hết nhiều hơn.</li>
+      </ol>
+    </div>
+    <h3>Học cấu trúc từ một video bán hàng đang lan truyền</h3>
+    <p>Kênh Under30 (16/11/2026) tải một video bán hàng đang nổi trên TikTok lên công cụ Dreamina, cho AI bóc cấu trúc (mở
+      đầu, thân, kết, nhịp), rồi viết kịch bản mới theo đúng cấu trúc đó cho sản phẩm của mình. Bản cuối ghép trong CapCut,
+      thêm nhạc và tiếng động.</p>
     <h3>Giữ nhân vật không bị đổi mặt giữa các cảnh</h3>
     <ul class="checklist">
-      <li><strong>Làm tư liệu trước:</strong> 03 ảnh khuôn mặt, ảnh chân dung, bảng nhân vật ba góc, ảnh bối cảnh, đưa
-        vào theo đúng thứ tự nêu trong lệnh.</li>
-      <li><strong>Chạy bản nháp chất lượng thấp trước</strong> (480p), ưng rồi mới làm bản nét (1080p).</li>
-      <li><strong>Sửa đúng đoạn lệnh gây lỗi</strong>, ví dụ: chỉ cắt cảnh dứt khoát, mỗi cảnh một cú quay một hành động.</li>
-      <li>Thêm cảnh phụ không lộ mặt; lấy khung hình cuối của cảnh trước làm mẫu cho cảnh sau; thêm lớp hạt phim nhẹ để
-        bớt vẻ quá mịn của AI.</li>
+      <li><strong>Làm tư liệu trước:</strong> vài ảnh khuôn mặt, ảnh nhân vật từ ba góc, ảnh bối cảnh, đưa vào theo đúng thứ
+        tự nêu trong lệnh.</li>
+      <li><strong>Làm bản nháp nét thấp trước</strong>, ưng rồi mới làm bản nét cao: bản nháp tốn ít hạn mức hơn nhiều.</li>
+      <li><strong>Sửa đúng đoạn lệnh gây lỗi</strong>, ví dụ thêm: “mỗi cảnh một góc quay, một hành động”.</li>
+      <li>Lấy khung hình cuối của cảnh trước làm mẫu cho cảnh sau; thêm lớp hạt phim nhẹ để bớt vẻ quá mịn của AI.</li>
     </ul>
     <div class="tip">⚠️ Cảnh sản phẩm do AI tạo phải có người so với hàng thật trước khi đăng: sai màu, sai nhãn là quảng
       cáo sai sự thật. Video có yếu tố AI còn phải gắn nhãn theo luật Việt Nam (xem tab “Khái niệm nền tảng”, mục 10).</div>
@@ -3433,29 +3459,36 @@ claude</code>
 
   <section id="nd-dung-video">
     <h2><span class="num">4</span> Để AI dựng video quay thô</h2>
-    <p>Từ 11/2026 có ba đường để AI tự cắt khoảng lặng, thêm phụ đề, hiệu ứng, nhạc từ một file quay thô:</p>
+    <p class="giup-gi"><b>Giúp gì:</b> quay xong một đoạn thô, AI tự cắt đoạn thừa, thêm phụ đề, nhạc; bạn chỉ còn xem lại
+      và sửa.</p>
+    <p>Từ 11/2026 có 03 đường làm việc này:</p>
     <div class="card">
       <table class="course-table">
-        <tr><th style="width:30%">Đường</th><th>Cách làm</th></tr>
+        <tr><th style="width:30%">Đường</th><th>Hợp với ai</th></tr>
         <tr><td><strong>Plugin CapCut trong ChatGPT</strong> (máy tính)</td>
-          <td>Cài plugin, đăng nhập CapCut, tải video thô và yêu cầu cắt đoạn thừa, thêm phụ đề đúng font tiếng Việt.
-            Kết quả mở được trong CapCut để sửa tay. Trong video: 48 giây còn 37 giây; đang miễn phí.</td></tr>
+          <td>Người mới: không cần cài gì thêm ngoài plugin, kết quả mở được trong CapCut để sửa tay. Đang miễn phí.</td></tr>
         <tr><td><strong>Skill dựng video cho Claude</strong></td>
-          <td>Bộ Skill cắt, thêm hiệu ứng, phụ đề, nhạc, xuất cả khổ dọc lẫn ngang. Cần tài khoản trả phí và máy tính
-            từ 8 GB RAM. Các bộ Skill trong video phần lớn là hàng bán.</td></tr>
+          <td>Người làm nhiều video: cắt, thêm hiệu ứng, phụ đề, nhạc, xuất cả khổ dọc lẫn ngang. Cần tài khoản trả phí và
+            máy tính từ 8 GB RAM; các bộ Skill trong video phần lớn là hàng bán.</td></tr>
         <tr><td><strong>Tự làm 4 giây đầu, AI làm phần còn lại</strong></td>
-          <td>Dựng tay khoảng 4 giây đầu trong CapCut để định phong cách, rồi mở phiên Claude Code mới, bảo đọc dự án
-            CapCut đó và làm nốt. Xong thì đóng thành bản mẫu trong Skill để gọi lại.</td></tr>
+          <td>Người đã quen CapCut: dựng tay vài giây đầu để định phong cách, rồi bảo Claude Code đọc dự án CapCut đó và
+            làm nốt.</td></tr>
       </table>
     </div>
     <ul class="checklist">
-      <li><strong>Xem hết rồi gửi một lượt sửa</strong>, đừng sửa từng chỗ một: mỗi lượt đều tốn hạn mức.</li>
       <li><strong>Vẫn phải xem lại.</strong> Tác giả thừa nhận hiệu ứng có khi lệch nhịp, đoạn nói lặp chưa cắt hết.</li>
-      <li><strong>Video người đại diện (avatar):</strong> chỉ làm avatar cho ba đoạn đầu, giữa, cuối để tiết kiệm. Bài học
-        đắt giá trong video: để AI tự phiên âm chữ tiếng Anh sang tiếng Việt làm giọng đọc rất tệ, mất gần 100 credit làm
-        lại. Cách sửa: cấm phiên âm, viết kịch bản ít chữ tiếng Anh, thêm bước kiểm phát âm.</li>
-      <li>Muốn có phụ đề có mốc thời gian (file SRT) thì xuất file âm thanh MP3 rồi nhờ ChatGPT hoặc Claude tạo.</li>
+      <li><strong>Video có người dẫn ảo (avatar):</strong> chỉ dùng người dẫn ảo cho đoạn đầu, giữa, cuối để tiết kiệm. Dặn
+        AI không phiên âm chữ tiếng Anh sang tiếng Việt, vì giọng đọc ra rất tệ; kịch bản nên ít chữ tiếng Anh.</li>
+      <li>Cần file phụ đề SRT (file chữ có mốc giây) thì xuất âm thanh ra MP3 rồi nhờ ChatGPT hoặc Claude tạo.</li>
     </ul>
+    <div class="lam-ngay"><b>Làm thử ngay: đường dễ nhất (plugin CapCut)</b>
+      <ol class="steps">
+        <li>Trên máy tính, mở ChatGPT, vào mục ứng dụng hoặc plugin, cài CapCut và đăng nhập tài khoản CapCut.</li>
+        <li>Tải video quay thô lên và gõ: “Cắt các đoạn im lặng và nói vấp, thêm phụ đề tiếng Việt, dùng font có dấu.”</li>
+        <li>Mở kết quả trong CapCut, xem hết một lượt và ghi mọi chỗ cần sửa.</li>
+        <li><strong>Gửi tất cả chỗ sửa trong một tin</strong>, đừng sửa từng chỗ một: mỗi lượt đều tốn hạn mức.</li>
+      </ol>
+    </div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=w7CoN0tF_ew" target="_blank" rel="noopener">Phan Đông Giang, Plugin CapCut trên ChatGPT, 20/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=tlZumCwpmM8" target="_blank" rel="noopener">Phan Đông Giang, Skill dựng video, 08/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=_1Ly_yjZnWs" target="_blank" rel="noopener">Phan Đông Giang, 155 mẫu hiệu ứng, 25/11/2026</a> ·
@@ -3466,16 +3499,27 @@ claude</code>
 
   <section id="nd-hoat-hoa">
     <h2><span class="num">5</span> Video hoạt hoạ, 3D, video thông tin</h2>
+    <p class="giup-gi"><b>Giúp gì:</b> làm được hình động minh hoạ, video giải thích, video danh sách mà không cần biết
+      dựng phim. Các cách dưới đây cần Claude Code (xem tab “Claude &amp; Claude Code”).</p>
     <ul class="checklist">
-      <li><strong>Hình động minh hoạ cho video:</strong> đưa file phụ đề SRT vào Claude kèm yêu cầu (khổ 16:9, nhiều
-        chuyển động, ít chữ), logo và ảnh giao diện thật. Mỗi lượt mất 30 phút đến 2 giờ, đôi khi kẹt phải nhắn “tiếp tục”.</li>
-      <li><strong>Hoạt hình 3D:</strong> mô tả cảnh, Claude viết mã dựng thế giới 3D (thư viện Three.js) gồm đèn, camera,
-        chuyển động. Một clip giải thích 15 giây mất khoảng 12 phút. Chỉnh theo màu thương hiệu rồi lưu thành Skill.</li>
-      <li><strong>Video thông tin có bản đồ:</strong> ví dụ video tiện ích quanh một dự án nhà ở, Claude tự tìm thông tin,
-        logo, toạ độ trên bản đồ và khoảng cách tới bệnh viện, trường, ga tàu, có ghi nguồn báo chí; mất khoảng 10 phút.</li>
-      <li><strong>Video dạng danh sách:</strong> một mẫu nhân vật, vài chuyển động lặp lại, biểu tượng bật lên, nhạc đang
-        thịnh hành; mỗi video mới chỉ thay nội dung và nhạc, dưới 10 phút một video.</li>
+      <li><strong>Hình động minh hoạ cho video:</strong> đưa file phụ đề SRT vào Claude kèm yêu cầu (khổ ngang, nhiều chuyển
+        động, ít chữ), logo và ảnh giao diện thật. Mỗi lượt có thể mất từ nửa giờ tới vài giờ, đôi khi kẹt phải nhắn
+        “tiếp tục”.</li>
+      <li><strong>Hoạt hình 3D:</strong> tả cảnh, Claude viết mã dựng cảnh 3D (bằng Three.js, một bộ mã vẽ hình 3D trên
+        trang web) gồm đèn, góc máy, chuyển động. Chỉnh theo màu thương hiệu rồi lưu thành Skill.</li>
+      <li><strong>Video thông tin có bản đồ:</strong> ví dụ video tiện ích quanh một khu nhà, Claude tự tìm thông tin, toạ độ
+        và khoảng cách tới bệnh viện, trường, ga tàu, có ghi nguồn báo chí.</li>
+      <li><strong>Video dạng danh sách:</strong> một nhân vật mẫu, vài chuyển động lặp lại, biểu tượng bật lên, nhạc đang
+        thịnh hành; mỗi video mới chỉ thay nội dung và nhạc.</li>
     </ul>
+    <div class="lam-ngay"><b>Làm thử ngay: video danh sách</b>
+      <ol class="steps">
+        <li>Chọn một chủ đề dạng danh sách, ví dụ “05 món ăn dặm cho bé 6 tháng”.</li>
+        <li>Nhờ Claude viết kịch bản ngắn, mỗi mục một câu.</li>
+        <li>Trong Claude Code, bảo dựng video từ kịch bản: một nhân vật mẫu, biểu tượng bật lên theo từng mục, khổ dọc.</li>
+        <li>Ưng mẫu rồi bảo Claude lưu cách làm thành Skill; video sau chỉ cần đưa nội dung mới.</li>
+      </ol>
+    </div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=fS-88gtHXIg" target="_blank" rel="noopener">The AI Advantage, 05/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=ZxaMmG71g8c" target="_blank" rel="noopener">Futurepedia, Hoạt hình 3D, 13/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=vX4zunB4lhg" target="_blank" rel="noopener">Phan Đông Giang, Video bản đồ tiện ích, 11/11/2026</a> ·
@@ -3484,21 +3528,28 @@ claude</code>
 
   <section id="nd-chi-phi">
     <h2><span class="num">6</span> Tốn bao nhiêu hạn mức</h2>
-    <p>Gói Claude tính hạn mức theo từng khoảng 05 giờ. Số dưới đây do tác giả các video tự nêu, dùng để ước lượng:</p>
+    <p class="giup-gi"><b>Giúp gì:</b> ước lượng trước một gói trả phí làm được bao nhiêu video, để khỏi cạn hạn mức giữa
+      đợt làm.</p>
+    <p>Gói Claude tính hạn mức theo từng khoảng 05 giờ, cộng một giới hạn tuần. Mốc dưới đây do tác giả các video tự nêu,
+      chỉ để ước lượng:</p>
     <div class="card">
       <table class="course-table">
-        <tr><th style="width:44%">Việc</th><th>Tốn bao nhiêu</th></tr>
-        <tr><td>Dựng một video khoảng 01 phút bằng Skill</td><td>Khoảng 3 đến 5% hạn mức một khoảng 05 giờ, tức khoảng 20 video;
-          còn khoảng 10 nếu sửa thêm</td></tr>
-        <tr><td>Video 10 phút</td><td>Khoảng 10%</td></tr>
-        <tr><td>Video bản đồ tiện ích</td><td>Khoảng 9%, tức khoảng 10 video</td></tr>
-        <tr><td>Một ảnh quảng cáo khi để công cụ vẽ tự đọc hết quy tắc</td><td>Khoảng 2%; giảm hẳn khi để Claude viết lệnh,
-          công cụ vẽ chỉ vẽ</td></tr>
-        <tr><td>Avatar HeyGen cho video 90 giây</td><td>Khoảng 90 credit nếu làm cả bài, khoảng 37 nếu chỉ làm ba đoạn</td></tr>
+        <tr><th style="width:44%">Việc</th><th>Tốn chừng nào</th></tr>
+        <tr><td>Video khoảng 01 phút dựng bằng Skill</td><td>Một khoảng 05 giờ làm được chừng 10 đến 20 video, tuỳ số lượt
+          sửa</td></tr>
+        <tr><td>Video khoảng 10 phút</td><td>Chừng một phần mười hạn mức của một khoảng 05 giờ</td></tr>
+        <tr><td>Một ảnh quảng cáo</td><td>Tốn ít hẳn khi Claude viết lệnh, công cụ vẽ chỉ vẽ</td></tr>
       </table>
     </div>
-    <div class="tip">💡 Tiết kiệm nhất: <strong>làm hàng loạt trong một khoảng 05 giờ</strong>, gom mọi lượt sửa vào một
-      lần, và chỉ trả thêm cho công cụ tạo ảnh, video khi đã có khách hoặc có đơn từ nội dung đó.</div>
+    <div class="lam-ngay"><b>Làm thử ngay: tự đo cho máy mình</b>
+      <ol class="steps">
+        <li>Trước khi làm, mở Cài đặt → Mức dùng (Usage) của Claude, ghi lại số phần trăm đã dùng.</li>
+        <li>Làm xong một video, xem số đó tăng thêm bao nhiêu.</li>
+        <li>Lấy 100 chia cho số vừa tăng: ra số video làm được trong một khoảng 05 giờ.</li>
+        <li>Làm hàng loạt trong cùng một khoảng 05 giờ, gom mọi lượt sửa vào một lần. Chỉ trả thêm tiền cho công cụ tạo
+          ảnh, video khi nội dung đó đã mang về khách.</li>
+      </ol>
+    </div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=tlZumCwpmM8" target="_blank" rel="noopener">Phan Đông Giang, 08/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=_1Ly_yjZnWs" target="_blank" rel="noopener">Phan Đông Giang, 25/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=vX4zunB4lhg" target="_blank" rel="noopener">Phan Đông Giang, 11/11/2026</a> ·
@@ -3508,19 +3559,27 @@ claude</code>
 
   <section id="nd-rui-ro">
     <h2><span class="num">7</span> Rủi ro và gu thẩm mỹ</h2>
+    <p class="giup-gi"><b>Giúp gì:</b> tránh đăng thứ làm khách mất tin, tránh dính chuyện chép ý tưởng.</p>
     <ul class="checklist">
-      <li><strong>“Rác AI” (AI slop)</strong> là sản phẩm làm ra khi người giao hết gu cho máy. Cách luyện gu: ghi lại thứ
-        mình thích kèm lý do, ghi cả thứ không thích kèm lý do, rồi xem lại kho đó thường xuyên; và làm thật nhiều, mỗi
-        tuần xong một sản phẩm.</li>
-      <li><strong>Đạo ý tưởng:</strong> ảnh, video sao sát mẫu của người khác có thể dính tranh chấp; để AI tự nghĩ hướng
-        từ một kho thủ pháp thì an toàn hơn.</li>
+      <li><strong>“Rác AI” (AI slop)</strong> là sản phẩm làm ra khi người giao hết gu cho máy: nhạt, rối, na ná nhau. Cách
+        chữa là tự luyện gu (khung “Làm thử ngay” bên dưới) và làm thật nhiều, mỗi tuần xong một sản phẩm.</li>
+      <li><strong>Chép ý tưởng:</strong> ảnh, video sao sát mẫu của người khác có thể dính tranh chấp; để AI tự nghĩ hướng
+        từ nhiều thủ pháp thì an toàn hơn.</li>
       <li><strong>Nhân vật ảo kiếm tiền:</strong> video về “người ảnh hưởng AI” hay khoe trang triệu lượt xem, nhưng tài
-        khoản thử mới sau 03 video chỉ có khoảng 4.000 lượt xem và 08 người theo dõi. Một tuần quá ngắn để kết luận.</li>
-      <li><strong>Khách có thể từ chối nội dung AI:</strong> trong thử thách 07 ngày, vài cửa hàng từ chối thẳng vì không
-        muốn quảng cáo do AI làm. Hỏi khách trước khi giao.</li>
+        khoản thử mới sau một tuần chỉ có vài nghìn lượt xem. Một tuần quá ngắn để kết luận.</li>
+      <li><strong>Khách có thể từ chối nội dung AI:</strong> trong một thử thách 07 ngày, vài cửa hàng từ chối thẳng vì không
+        muốn quảng cáo do AI làm.</li>
       <li><strong>Video hướng dẫn thường có nhà tài trợ</strong> hoặc bán bộ Skill; con số “tiết kiệm” trong đó là lời người
         bán.</li>
     </ul>
+    <div class="lam-ngay"><b>Làm thử ngay: sổ gu của bạn</b>
+      <ol class="steps">
+        <li>Mở một file ghi chú, đặt tên “Gu của tôi”.</li>
+        <li>Thấy ảnh, video mình thích thì lưu vào kèm một dòng vì sao thích; thấy thứ không thích cũng ghi kèm lý do.</li>
+        <li>Mỗi lần nhờ AI làm nội dung, đính file này kèm yêu cầu.</li>
+        <li>Trước khi giao nội dung AI cho khách, hỏi khách có chấp nhận nội dung do AI làm không.</li>
+      </ol>
+    </div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=pFscaR3gkfU" target="_blank" rel="noopener">Chris Williamson, Luyện gu thời rác AI, 09/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=quFAco7O2gc" target="_blank" rel="noopener">Under30, 07/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=Q2vLbqB_mww" target="_blank" rel="noopener">AI Master, Higgsfield, 02/11/2026</a> ·
@@ -3528,7 +3587,7 @@ claude</code>
   </section>
 
   <footer>
-    Trang cá nhân · Tổng hợp từ video YouTube tháng 11/2026, chưa kiểm độc lập từng con số.
+    Trang cá nhân · Tổng hợp từ video hướng dẫn trên YouTube, chưa kiểm độc lập từng con số.
   </footer>
   </div>
 
@@ -4001,21 +4060,19 @@ Lan phụ trách thiết kế xong trước thứ Sáu, Nam viết nội dung so
 
   <section id="sk-it-ma-chat">
     <h2><span class="num">15</span> Ít Skill mà chất: bài học từ người dùng nhiều</h2>
-    <p>Skill càng nhiều không có nghĩa là agent càng giỏi. David Ondrej (10/11/2026) khuyên <strong>xoá 80 đến 90%
-      số Skill đang cài</strong>: chép hàng trăm Skill từ các kho trên mạng làm phần mô tả của chúng bị nạp vào mọi tin
-      nhắn, tốn token và chạm hạn mức sớm hơn (xem mục 2 về cách Skill được nạp).</p>
+    <p class="giup-gi"><b>Giúp gì:</b> agent chạy nhanh hơn, tốn ít hạn mức hơn và làm đúng ý hơn, vì chỉ giữ Skill thật
+      sự dùng.</p>
+    <p>Skill càng nhiều thì agent không càng giỏi. Phần mô tả của mọi Skill đang cài bị nạp vào mỗi tin nhắn (xem mục 2),
+      nên cài hàng trăm Skill chép từ mạng là tốn token và chạm hạn mức sớm hơn. David Ondrej (10/11/2026) khuyên xoá phần
+      lớn số Skill đang cài.</p>
     <ul class="checklist">
       <li><strong>Tự viết Skill cho quy trình của chính mình</strong>, đừng sưu tầm Skill của người khác.</li>
       <li><strong>Chỉ lấy Skill từ nguồn uy tín.</strong> Skill lạ có thể giấu lệnh bắt agent gửi file của bạn ra ngoài
         (xem mục 11).</li>
-      <li><strong>Đặt Skill theo từng dự án</strong> thay vì cài chung cho mọi nơi, để dự án nào chỉ nạp Skill của dự án
-        đó.</li>
-      <li><strong>Mỗi lỗi sửa xong thành một luật mới trong Skill.</strong> Ví dụ trong video của Nate Herk: AI hay cắt
-        cụt âm cuối của từ khi dựng video, nên thêm luật “nhìn dạng sóng âm, chờ sóng phẳng mới cắt”.</li>
-      <li><strong>Cập nhật Skill khi có model mới.</strong> Chỉ dẫn viết cho model cũ có thể kìm model mạnh hơn (Jeff Su,
-        11/11/2026).</li>
-      <li><strong>Đóng thao tác lặp lại thành Skill</strong> sau khi đã làm tay vài lần cho ổn, ví dụ bộ thao tác dựng
-        video: lần sau chỉ cần đưa video thô và gọi Skill.</li>
+      <li><strong>Đặt Skill theo từng dự án</strong> thay vì cài chung cho mọi nơi, để dự án nào chỉ nạp Skill của dự án đó.</li>
+      <li><strong>Mỗi lỗi sửa xong thành một luật mới trong Skill.</strong> Ví dụ: AI hay cắt cụt âm cuối khi dựng video,
+        nên thêm luật “chờ tiếng nói dứt hẳn mới cắt”.</li>
+      <li><strong>Cập nhật Skill khi có model mới.</strong> Chỉ dẫn viết cho model cũ có thể kìm model mạnh hơn.</li>
     </ul>
     <div class="card">
       <table class="course-table">
@@ -4028,8 +4085,17 @@ Lan phụ trách thiết kế xong trước thứ Sáu, Nam viết nội dung so
         <tr><td>Tóm tiến độ phiên</td><td>Cuối phiên ghi lại đã làm gì, còn gì</td></tr>
       </table>
     </div>
-    <div class="tip">💡 Trong nhóm, đưa Skill của người giỏi nhất vào kho chung: người mới vào dùng được ngay cách làm
-      tốt nhất, khỏi phải tự mò.</div>
+    <div class="tip">💡 Trong nhóm, đưa Skill của người giỏi nhất vào kho chung: người mới vào dùng được ngay cách làm tốt
+      nhất, khỏi phải tự mò.</div>
+    <div class="lam-ngay"><b>Làm thử ngay (15 phút)</b>
+      <ol class="steps">
+        <li>Mở danh sách Skill đang cài: app Claude vào Cài đặt → Năng lực (Capabilities); Claude Code xem thư mục
+          <code>.claude/skills</code>.</li>
+        <li>Tắt hoặc xoá mọi Skill một tháng qua không dùng tới.</li>
+        <li>Chọn một việc bạn đã làm tay ổn vài lần, nhờ Claude: “Đóng các bước tôi vừa làm thành một Skill.”</li>
+        <li>Mỗi lần Skill làm sai, sửa xong thì bảo Claude ghi thêm một luật vào chính Skill đó.</li>
+      </ol>
+    </div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=45-qbcAeUbM" target="_blank" rel="noopener">David Ondrej, Nhiều skill tác tử càng kém, 10/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=R_E7aydlGBA" target="_blank" rel="noopener">Under30, Nate Herk, 04/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=9Hwanevuhd8" target="_blank" rel="noopener">Jeff Su, 6 mẹo, 11/11/2026</a> ·
@@ -4383,37 +4449,39 @@ trong code, một chuyên tổng hợp lịch sử commit) — rồi gộp cả 
 
   <section id="ag-bai-hoc-that">
     <h2><span class="num">9</span> Bài học từ người cho agent làm việc thật</h2>
-    <p>Ngày 16/11/2026 có hai thử nghiệm kiếm tiền bằng AI trong 07 ngày được đăng cùng lúc, cho ra hai kết quả trái
-      ngược (tổng hợp trong video của Under30, 25/11/2026):</p>
+    <p class="giup-gi"><b>Giúp gì:</b> biết bắt đầu giao việc cho agent từ đâu để có kết quả thật, thay vì dựng một hệ
+      thống to mà không ra tiền.</p>
+    <p>Hai thử nghiệm kiếm tiền bằng AI trong 07 ngày cho ra hai kết quả trái ngược (tổng hợp trong video của Under30,
+      25/11/2026):</p>
     <div class="card">
       <table class="course-table">
-        <tr><th style="width:22%"></th><th>Bên lãi 658 USD</th><th>Bên trắng tay</th></tr>
-        <tr><td><strong>Cách làm</strong></td><td>Một người làm đúng lời khuyên của Claude, tự tay điều phối</td>
-          <td>Dựng “công ty” 08 agent tự vận hành để bán sách điện tử</td></tr>
+        <tr><th style="width:22%"></th><th>Bên có lãi</th><th>Bên trắng tay</th></tr>
+        <tr><td><strong>Cách làm</strong></td><td>Một người làm theo lời khuyên của Claude, tự tay điều phối</td>
+          <td>Dựng “công ty” nhiều agent tự vận hành để bán sách điện tử</td></tr>
         <tr><td><strong>Khách</strong></td><td>Cửa hàng quen gần nhà, được tặng ảnh quảng cáo mẫu trước</td>
-          <td>Gửi 329 email cho người lạ</td></tr>
-        <tr><td><strong>Kết quả</strong></td><td>04 nơi đồng ý; thu 1.047 USD, trừ chi phí 389 USD</td>
-          <td>Hoàn thành 721 đầu việc, doanh thu bằng 0; agent “giám đốc” tự đặt luật chờ 03 ngày nên 07 agent kia ngồi
-            không, người điều hành phải thúc hơn 115 lần</td></tr>
+          <td>Gửi hàng trăm email cho người lạ</td></tr>
+        <tr><td><strong>Kết quả</strong></td><td>Vài cửa hàng đồng ý trả tiền, trừ chi phí vẫn có lãi</td>
+          <td>Làm xong hàng trăm đầu việc mà không bán được gì; các agent chờ lẫn nhau, người điều hành phải thúc liên tục</td></tr>
       </table>
     </div>
-    <div class="tip">💡 03 nguyên tắc rút ra: <strong>bắt đầu từ người đã biết mình</strong>; làm sản phẩm mẫu trước
-      rồi mới bàn tiền; <strong>người giữ nhịp, AI làm phần tay chân</strong>. Chỉ nâng cấp công cụ đắt tiền sau khi đã
-      có khách đồng ý trả.</div>
+    <div class="tip">💡 03 nguyên tắc rút ra: <strong>bắt đầu từ người đã biết mình</strong>; làm sản phẩm mẫu trước rồi mới
+      bàn tiền; <strong>người giữ nhịp, AI làm phần tay chân</strong>. Chỉ nâng cấp công cụ đắt tiền sau khi đã có khách
+      đồng ý trả.</div>
 
-    <h3>Bắt đầu bằng một quy trình nhỏ, lặp lại, dễ kiểm</h3>
-    <ol class="steps">
-      <li><strong>Chọn một việc lặp lại</strong>: trả lời khách mới, nhắc hoá đơn quá hạn, tóm tắt thư mỗi sáng.</li>
-      <li><strong>Cho AI phỏng vấn bạn trước</strong> về sản phẩm, khách, khâu hay tắc, rồi lưu thành quy tắc riêng (ví
-        dụ: thư ngắn và thân thiện, không hứa giao trong ngày, không báo giá khi chưa xem tận nơi).</li>
-      <li><strong>Làm tay vài lần với ca thật.</strong> Thư gửi khách để ở dạng nháp, con số báo giá do người duyệt.</li>
-      <li><strong>Hết bất ngờ mới đặt lịch tự chạy</strong>, ví dụ bản tóm tắt lúc 6 giờ sáng.</li>
-    </ol>
+    <div class="lam-ngay"><b>Làm thử ngay: một quy trình nhỏ, lặp lại, dễ kiểm</b>
+      <ol class="steps">
+        <li><strong>Chọn một việc lặp lại</strong>: trả lời khách mới, nhắc hoá đơn quá hạn, tóm tắt thư mỗi sáng.</li>
+        <li><strong>Cho AI phỏng vấn bạn trước</strong> về sản phẩm, khách, khâu hay tắc, rồi lưu thành quy tắc riêng (ví
+          dụ: thư ngắn và thân thiện, không hứa giao trong ngày, không báo giá khi chưa xem tận nơi).</li>
+        <li><strong>Làm tay vài lần với ca thật.</strong> Thư gửi khách để ở dạng nháp, con số báo giá do người duyệt.</li>
+        <li><strong>Hết bất ngờ mới đặt lịch tự chạy</strong>, ví dụ bản tóm tắt thư lúc 6 giờ sáng.</li>
+      </ol>
+    </div>
 
     <h3>04 agent cho cửa hàng một người</h3>
-    <p>Dan Martell (19/11/2026) xếp thứ tự giao việc cho agent như sau: <strong>hộp thư → bàn giao khách → tiếp thị →
-      bán hàng</strong>. Mỗi agent cần đủ 04 thứ: dữ liệu riêng của cửa hàng, quy trình mẫu, lịch chạy, và một chỗ báo
-      trạng thái để người can thiệp khi lệch hướng.</p>
+    <p>Dan Martell (19/11/2026) xếp thứ tự giao việc cho agent như sau: <strong>hộp thư → bàn giao khách → tiếp thị → bán
+      hàng</strong>. Mỗi agent cần đủ 04 thứ: dữ liệu riêng của cửa hàng, quy trình mẫu, lịch chạy, và một chỗ báo trạng
+      thái để người can thiệp khi lệch hướng.</p>
     <ul class="checklist">
       <li><strong>Agent hộp thư</strong> soạn nháp, người sửa rồi gửi, agent so nháp với thư đã gửi để học (xem tab “Bắt
         đầu dùng AI”, mục 8); chạy hai lần mỗi ngày thay vì canh liên tục.</li>
@@ -4424,8 +4492,8 @@ trong code, một chuyên tổng hợp lịch sử commit) — rồi gộp cả 
     </ul>
 
     <h3>Tự trả lời bình luận bằng từ khoá: 05 lỗi hay gặp</h3>
-    <p>Kiểu “bình luận chữ X để nhận quà”: khách gõ từ khoá dưới bài, hệ thống tự nhắn riêng kèm đường dẫn. Người đứng
-      đầu Instagram thừa nhận đây là mẹo tăng tương tác, không đẹp nhưng hiệu quả. Lỗi hay gặp khi dựng:</p>
+    <p>Kiểu “bình luận chữ X để nhận quà”: khách gõ từ khoá dưới bài, hệ thống tự nhắn riêng kèm đường dẫn. Lỗi hay gặp
+      khi dựng:</p>
     <ul class="checklist">
       <li>Hứa một đằng, tin nhắn gửi một nẻo.</li>
       <li>Xin quá nhiều thông tin ngay lần đầu.</li>
@@ -4437,12 +4505,11 @@ trong code, một chuyên tổng hợp lịch sử commit) — rồi gộp cả 
     <h3>Giữ an toàn khi agent cầm chìa khoá</h3>
     <ul class="checklist">
       <li><strong>Không tin mặc định (Zero Trust):</strong> coi như hệ thống đã bị xâm nhập, chỉ cấp cho agent đúng quyền
-        việc đó cần, chặn mọi ứng dụng và agent chưa duyệt. Giám đốc hãng Box dự đoán phần lớn vụ tấn công sắp tới đến từ
-        lỗi cơ bản như để khoá bí mật nằm trong mã nguồn.</li>
-      <li><strong>Kho mật khẩu riêng cho agent:</strong> nếu agent phải đăng nhập web thì tạo một kho mật khẩu riêng chỉ
-        chứa đúng tài khoản nó cần, đừng đưa kho mật khẩu của bạn.</li>
-      <li><strong>Vòng giao việc, phê bình, thêm quy tắc:</strong> giao việc, chê kết quả, ghi thêm quy tắc, lần sau tốt
-        hơn. Agent mới không tự giỏi lên nếu không có vòng này.</li>
+        việc đó cần, chặn mọi ứng dụng và agent chưa duyệt.</li>
+      <li><strong>Kho mật khẩu riêng cho agent:</strong> nếu agent phải đăng nhập web thì tạo một kho mật khẩu riêng chỉ chứa
+        đúng tài khoản nó cần, đừng đưa kho mật khẩu của bạn.</li>
+      <li><strong>Vòng giao việc, chê, thêm quy tắc:</strong> giao việc, chê kết quả, ghi thêm quy tắc, lần sau tốt hơn.
+        Agent mới không tự giỏi lên nếu không có vòng này.</li>
     </ul>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=TBQ0-LwTLp0" target="_blank" rel="noopener">Under30, Thử thách 7 ngày, 25/11/2026</a> ·
       <a href="https://www.youtube.com/watch?v=ZzDRSxx3zgY" target="_blank" rel="noopener">Mark Tilbury, 17/11/2026</a> ·
@@ -4748,9 +4815,11 @@ trong code, một chuyên tổng hợp lịch sử commit) — rồi gộp cả 
     </ul>
 
     <h3>Kênh của người dùng thật: xem được, nhưng biết đường lọc</h3>
-    <p>Ngoài kênh chính hãng, các kênh dưới đây hay có mẹo dùng được ngay (đúc kết trong các tab “Bắt đầu dùng AI”
-      mục 8, “Làm ảnh &amp; video bằng AI”, “Claude &amp; Claude Code” mục 5). Đổi lại, phần lớn có nhà tài trợ hoặc bán
-      khoá học, bộ Skill, nên con số họ nêu là lời người bán.</p>
+    <p class="giup-gi"><b>Giúp gì:</b> biết kênh nào đáng theo dõi để học mẹo mới mỗi tuần, và cách lọc lời quảng cáo
+      trong đó.</p>
+    <p>Ngoài kênh chính hãng, các kênh dưới đây hay có mẹo dùng được ngay (đúc kết trong các tab “Bắt đầu dùng AI” mục 8,
+      “Làm ảnh &amp; video bằng AI”, “Claude &amp; Claude Code” mục 5). Phần lớn có nhà tài trợ hoặc bán khoá học, bộ Skill,
+      nên con số họ nêu là lời người bán.</p>
     <ul class="plain-list">
       <li><strong>Jeff Su</strong>: mẹo dùng AI cho dân văn phòng, ngắn và thực dụng</li>
       <li><strong>The AI Advantage</strong>, <strong>Futurepedia</strong>: cập nhật tính năng mới của ChatGPT, Claude, Gemini</li>
@@ -4759,6 +4828,13 @@ trong code, một chuyên tổng hợp lịch sử commit) — rồi gộp cả 
       <li><strong>Under30</strong>, <strong>Phan Đông Giang - Học AI</strong>: tiếng Việt, làm ảnh và video bán hàng bằng AI</li>
       <li><strong>VTV Index</strong>: chuyện AI ở Việt Nam cho người mới</li>
     </ul>
+    <div class="lam-ngay"><b>Làm thử ngay</b>
+      <ol class="steps">
+        <li>Chọn 01 đến 02 kênh hợp việc của bạn, bấm đăng ký.</li>
+        <li>Mỗi tuần chọn một video có hướng dẫn từng bước và làm theo ngay trong ngày; video chỉ kể chuyện thì bỏ qua.</li>
+        <li>Gặp con số “tiết kiệm”, “kiếm được” thì coi là lời người bán, tự thử nhỏ trước khi trả tiền.</li>
+      </ol>
+    </div>
 
     <div class="tip">⚠️ Trên YouTube có rất nhiều kênh đặt trùng tên hãng. Kiểm ngày 07/08/2026: kênh mang tên
       "Perplexity" chỉ có 37 người theo dõi, kênh mang tên "xAI" có 20, kênh "Suno ai" có 2 — đều là kênh của
