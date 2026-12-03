@@ -3091,6 +3091,7 @@ Hãy đóng vai người can ngăn: nêu 5 lý do không nên mua, và 3 phươn
       <li><a href="#claude-thuc-chien">Kinh nghiệm thực chiến với Claude Code</a></li>
       <li><a href="#claude-app-moi">App Claude bản mới (11/2026): tính năng đáng dùng</a></li>
       <li><a href="#claude-code-mien-phi">Dùng Claude Code miễn phí khi hết hạn mức</a></li>
+      <li><a href="#claude-tac-tu-theo-lich">Dựng tác tử AI tự làm việc hằng sáng, không cần viết mã</a></li>
     </ol>
   </nav>
 
@@ -3481,6 +3482,33 @@ claude</code>
       </ol>
     </div>
     <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=DFuzGIBKwJw" target="_blank" rel="noopener">AI Master, Dùng Claude Code miễn phí bằng 03 cách, 29/11/2026</a></div>
+  </section>
+
+  <section id="claude-tac-tu-theo-lich">
+    <h2><span class="num">8</span> Dựng tác tử AI tự làm việc hằng sáng, không cần viết mã</h2>
+    <p class="giup-gi"><b>Giúp gì:</b> Bạn giao một việc lặp lại mỗi tuần cho Claude, và kết quả nằm sẵn trong Google Drive trước khi bạn uống cà phê sáng.</p>
+    <p>Theo kênh AI Master, tác tử là Claude Code làm việc trong một thư mục trên máy. Tệp trong thư mục được giữ giữa các phiên, nên tác tử nhớ được việc lần trước, kể cả ghi chú tác tử tự viết, gọi là “auto memory (bộ nhớ tự ghi)”.</p>
+    <p>Bản đầu chạy tay trong thư mục để xem và sửa. Bản sau chuyển lên máy chủ Anthropic bằng tác vụ theo lịch, nên vẫn làm việc khi máy tính đã tắt.</p>
+    <ul class="checklist">
+      <li><strong>Chọn việc nhỏ, lặp lại, kiểm tra được bằng mắt</strong>: ví dụ 05 tin AI quan trọng của 24 giờ qua, mỗi tin một dòng kèm nguồn.</li>
+      <li><strong>Tệp claude.md là nơi ghi một lần điều bạn hay phải nói lại</strong>: bạn là ai, giọng văn, bản đồ thư mục, hai luật quan trọng là chỉ soạn nháp, không gửi và gặp chỗ chưa rõ thì hỏi trước.</li>
+      <li><strong>claude.md chỉ là ngữ cảnh, không phải ổ khóa</strong>: việc không được phép xảy ra (gửi tiền, email khách) thì đừng cấp quyền truy cập.</li>
+      <li><strong>Quy tắc cần theo lên máy chủ phải nằm trong skill</strong>: bộ nhớ tự ghi chỉ sống trên máy bạn, còn máy chủ không đọc được claude.md ở thư mục cục bộ.</li>
+      <li><strong>Gói Pro trở lên mới có tác vụ theo lịch</strong>, mỗi lần vận hành trừ vào hạn mức, nên bắt đầu với mỗi ngày một lần.</li>
+      <li><strong>Bốn sai lầm hay gặp</strong>: nối quá nhiều ứng dụng, giao việc không tự kiểm tra được, tin lần vận hành kết thúc là đạt, dựng cả đội tác tử trong một cuối tuần.</li>
+    </ul>
+    <div class="tip">⚠️ Video có quảng cáo Zapier MCP và khóa học của kênh. Các màn hình Claude có thể đổi sau vài tuần.</div>
+    <div class="lam-ngay"><b>Làm thử ngay</b>
+      <ol class="steps">
+        <li>Mở Claude desktop, chuyển sang tab Code, tạo phiên mới và chọn một thư mục mới, ví dụ “Morning Scout”.</li>
+        <li>Chọn model Sonnet cho việc rõ ràng, bật chế độ lập kế hoạch (Plan mode), mô tả việc và đọc kế hoạch trước khi duyệt.</li>
+        <li>Nhờ Claude tạo tệp claude.md rồi kiểm tra từng dòng, nhớ có luật “chỉ soạn nháp, không gửi” và “chưa rõ thì hỏi trước”.</li>
+        <li>Cho Claude viết skill, mở phiên mới trong cùng thư mục, gõ tên skill sau dấu gạch chéo, đọc kết quả như người xem và sửa bằng lời, ví dụ “viết như nhắn tin cho bạn”.</li>
+        <li>Vào mục Scheduled, chọn tác vụ mới thủ công, để trống trường thư mục, chép toàn bộ bước của skill và luật vào ô hướng dẫn, đặt chế độ tự duyệt, bật quyền Google Drive và Docs.</li>
+        <li>Chạy thử một lần, kiểm tra ba điều: có tìm trên web không, có mở tài liệu hôm trước không, tệp mới có nằm đúng chỗ trong Drive không; trong tuần đầu mở từng lần chạy ra đọc.</li>
+      </ol>
+    </div>
+    <div class="source-note">Theo video: <a href="https://www.youtube.com/watch?v=f_n8uwLBtms" target="_blank" rel="noopener">AI Master, Dựng hai tác tử AI với Claude Code, 03/12/2026</a></div>
   </section>
 
   <footer>
