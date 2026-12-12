@@ -10,10 +10,17 @@ Trang tĩnh 1 file: `index.html` (~4.070 dòng, đo 07/08/2026), HTML + CSS + va
 ## Cấu trúc
 - **2 tab chính**: "Kiến thức chung" (`concepts`) và "Tin mới" (`news`), cộng menu xổ "Công cụ AI (25)". Chuyển bằng `showTab(name)`; tab mặc định đọc từ `location.hash`, hash lạ thì rơi về `concepts`.
   - Tab **"Phân tích"** (`analysis`) đã bị **gỡ ngày 07/08/2026** theo yêu cầu của Huy — gỡ trọn 03 chỗ: nút trong `.tabs`, khối `<div id="tab-analysis">`, và khoá `analysis` trong bảng `tabs` của `showTab()`. Thêm/gỡ tab thì phải sờ đủ 03 chỗ này, thiếu chỗ thứ ba thì `showTab` ném lỗi trên `.hidden` của `null`.
-- **11 tab con** trong `concepts` (`showSubTab`), đo 26/11/2026, nhãn nút mang số thứ tự viết tay (`st-num`):
+- **12 tab con** trong `concepts` (`showSubTab`), đo 12/12/2026, nhãn nút mang số thứ tự viết tay (`st-num`):
   `general` (01) · `overview` (02) · `roadmap` (03) · `toolsdeep` (04) · `multiai` (05) · `claude` (06) ·
   `noidung` (07 · Làm ảnh & video bằng AI, thêm 26/11/2026) · `skills` (08) · `agentic` (09) ·
-  `thuatngu` (10) · `quiz` (11). Chèn tab giữa dãy thì đánh lại số các nút phía sau.
+  `khoahoc` (10 · Khóa AI Engineering, thêm 12/12/2026) · `thuatngu` (11) · `quiz` (12). Chèn tab giữa dãy thì
+  đánh lại số các nút phía sau.
+  - **Tab `khoahoc`**: 12 bài rút gọn, Việt hoá từ kho GitHub `rohitg00/ai-engineering-from-scratch` (MIT, 542 bài,
+    20 chặng, dành cho người viết mã), chỉ giữ bài áp dụng được không cần viết mã (chặng 11, 13, 14, 15, 18). Mỗi
+    mục theo khuôn `giup-gi` + `lam-ngay` + dòng «Theo bài gốc:» trỏ `aiengineeringfromscratch.com/learn/<chặng>/<bài>`
+    (trang này trả 404 thật cho bài không có, nên đo link được). Neo mục mang tiền tố `ae-`.
+  - ⚠️ `.example` giữ nguyên xuống dòng và thụt lề của mã nguồn: viết nội dung hộp trên MỘT dòng, ngắt bằng `<br>`,
+    nếu không hộp hiện thụt lề lổn nhổn ở khổ điện thoại (vấp 12/12/2026).
   - **Kiến thức tổng hợp từ YouTube (26/11/2026)**: nguồn là các mục `Chủ đề: AI` trong
     `/Users/Huy/Claude/TomTatYouTube/ket-qua/ban-tin-<ngày>.md` (31/10 tới 25/11, 57 video về CÁCH DÙNG AI;
     bỏ video tin ngành, chuyện công ty). Đã rải vào: `general` mục 8 `#thoi-quen-ai` · `overview` mục 5, 6 (thêm
